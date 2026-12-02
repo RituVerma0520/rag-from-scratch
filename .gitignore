@@ -151,6 +151,7 @@ activemq-data/
 
 # Environments
 .env
+.env.local
 .envrc
 .venv
 env/
@@ -221,3 +222,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Documents and generated data
+data/raw/
+data/processed/
+data/image_cache/
+models/
+indexes/
+*.faiss
+
+# macOS
+.DS_Store
