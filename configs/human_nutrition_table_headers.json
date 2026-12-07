@@ -1,0 +1,29 @@
+
+{
+    "document_id": "human_nutrition",
+    "header_overrides": {
+        "human_nutrition_p51_table0": {
+            "mode": "confirmed_internal",
+            "header_row_index": 0,
+            "column_names": [
+                "Minerals",
+                "Major Functions"
+            ]
+        },
+        "human_nutrition_p53_table0": {
+            "mode": "confirmed_internal",
+            "header_row_index": 0,
+            "column_names": [
+                "Vitamins",
+                "Major Functions"
+            ]
+        },
+        "human_nutrition_p54_table0": {
+            "mode": "headerless",
+            "column_names": [
+                "Nutrient",
+                "Function"
+            ]
+        }
+    }
+}

@@ -233,3 +233,6 @@ indexes/
 
 # macOS
 .DS_Store
+
+# Generated document processing outputs
+data/processed/
