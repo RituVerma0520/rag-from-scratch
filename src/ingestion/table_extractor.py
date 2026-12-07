@@ -433,8 +433,303 @@ def reconstruct_cell_text(
     return " ".join(row_texts)
 
 
+def validate_cell_word_geometry(
+    words: list[dict],
+    cell_bbox,
+    minimum_coverage: float = 0.80,
+    vertical_tolerance: float = 2.0
+) -> dict:
+    """Validate source geometry for spatial cell recovery."""
 
-def build_cell_record(
+    reasons = []
+
+    def valid_bbox(bbox):
+
+        return (
+            isinstance(bbox, (list, tuple))
+            and len(bbox) == 4
+            and all(
+                isinstance(value, (int, float))
+                and not isinstance(value, bool)
+                and isfinite(value)
+                for value in bbox
+            )
+            and bbox[2] > bbox[0]
+            and bbox[3] > bbox[1]
+        )
+
+    if not words:
+
+        return {
+            "passed": False,
+            "reasons": ["No source words"]
+        }
+
+    if not valid_bbox(cell_bbox):
+
+        return {
+            "passed": False,
+            "reasons": ["Invalid cell geometry"]
+        }
+
+    word_ids = [
+        word.get("word_id")
+        for word in words
+    ]
+
+    if (
+        None in word_ids
+        or len(word_ids) != len(set(word_ids))
+    ):
+
+        reasons.append(
+            "Missing or duplicate word identities"
+        )
+
+    valid_words = []
+
+    coverage_values = []
+
+    for word in words:
+
+        bbox = word.get("bbox")
+
+        if not valid_bbox(bbox):
+
+            reasons.append("Invalid source word geometry")
+
+            continue
+
+        if not word.get("text", "").strip():
+
+            reasons.append("Empty source word")
+
+            continue
+
+        coverage = (
+            intersection_area(bbox, cell_bbox)
+            / bbox_area(bbox)
+        )
+
+        coverage_values.append(coverage)
+
+        if coverage < minimum_coverage:
+
+            reasons.append(
+                "Insufficient word containment"
+            )
+
+        valid_words.append(word)
+
+    # Group words by vertical center.
+    def center_y(word):
+
+        return (
+            word["bbox"][1]
+            + word["bbox"][3]
+        ) / 2
+
+    lines = []
+
+    for word in sorted(
+        valid_words,
+        key=lambda word: (
+            center_y(word),
+            word["bbox"][0]
+        )
+    ):
+
+        y = center_y(word)
+
+        if (
+            not lines
+            or abs(y - lines[-1]["center_y"])
+            > vertical_tolerance
+        ):
+
+            lines.append({
+                "center_y": y,
+                "words": [word]
+            })
+
+        else:
+
+            lines[-1]["words"].append(word)
+
+    # Reject significant horizontal overlap
+    # between words on the same visual line.
+    for line in lines:
+
+        ordered = sorted(
+            line["words"],
+            key=lambda word: word["bbox"][0]
+        )
+
+        for previous, following in zip(
+            ordered,
+            ordered[1:]
+        ):
+
+            if (
+                following["bbox"][0]
+                < previous["bbox"][2] - 1.0
+            ):
+
+                reasons.append(
+                    "Overlapping words on a visual line"
+                )
+
+    return {
+        "passed": not reasons,
+
+        "source_word_count": len(words),
+
+        "visual_line_count": len(lines),
+
+        "minimum_word_coverage": (
+            min(coverage_values)
+            if coverage_values else None
+        ),
+
+        "reasons": list(dict.fromkeys(reasons))
+    }
+
+
+def analyze_spatial_cell_recovery(
+    raw_text: str | None,
+    recovered_text: str | None,
+    words: list[dict],
+    cell_bbox
+) -> dict:
+    """Analyze whether spatial recovery is sufficiently supported."""
+
+    raw = raw_text or ""
+
+    recovered = recovered_text or ""
+
+    raw_signature = "".join(raw.split())
+
+    recovered_signature = "".join(
+        recovered.split()
+    )
+
+    same_inventory = (
+        Counter(raw_signature)
+        == Counter(recovered_signature)
+    )
+
+    same_sequence = (
+        raw_signature == recovered_signature
+    )
+
+    # Only allow comma relocation automatically.
+    # Other punctuation can carry important meaning.
+    raw_without_commas = raw_signature.replace(
+        ",", ""
+    )
+
+    recovered_without_commas = (
+        recovered_signature.replace(",", "")
+    )
+
+    comma_only_reordering = (
+
+        same_inventory
+
+        and raw_without_commas
+        == recovered_without_commas
+
+        and not same_sequence
+
+    )
+
+    geometry = validate_cell_word_geometry(
+        words,
+        cell_bbox
+    )
+
+    reconstructed_from_words = (
+        reconstruct_cell_text(words)
+        if geometry["passed"]
+        else None
+    )
+
+    matches_source_reconstruction = (
+
+        reconstructed_from_words == recovered
+
+        and bool(recovered)
+
+    )
+
+    decision = "needs_review"
+
+    reasons = []
+
+    if not recovered.strip():
+
+        reasons.append("Recovered text is empty")
+
+    elif not same_inventory:
+
+        reasons.append(
+            "Character inventory mismatch"
+        )
+
+    elif not geometry["passed"]:
+
+        reasons.append(
+            "Source geometry validation failed"
+        )
+
+    elif not matches_source_reconstruction:
+
+        reasons.append(
+            "Recovered text does not match source words"
+        )
+
+    elif same_sequence:
+
+        decision = "spatial_candidate"
+
+        reasons.append(
+            "Non-whitespace character sequence preserved"
+        )
+
+    elif comma_only_reordering:
+
+        decision = "spatial_punctuation_recovery"
+
+        reasons.append(
+            "Comma relocation supported by source geometry"
+        )
+
+    else:
+
+        reasons.append(
+            "Complex character reordering requires review"
+        )
+
+    return {
+        "decision": decision,
+
+        "same_character_inventory": same_inventory,
+
+        "same_character_sequence": same_sequence,
+
+        "comma_only_reordering": comma_only_reordering,
+
+        "matches_source_reconstruction": (
+            matches_source_reconstruction
+        ),
+
+        "geometry": geometry,
+
+        "reasons": reasons
+    }
+
+
+def _build_initial_cell_record(
     row_index: int,
     column_index: int,
     bbox: list[float] | None,
@@ -522,6 +817,50 @@ def build_cell_record(
 
         "source_words": deepcopy(words)
     }
+
+
+def build_cell_record(
+    row_index: int,
+    column_index: int,
+    bbox,
+    raw_text: str | None,
+    words: list[dict]
+) -> dict:
+    """Build a cell and evaluate additional recovery evidence."""
+
+    cell = _build_initial_cell_record(
+        row_index=row_index,
+        column_index=column_index,
+        bbox=bbox,
+        raw_text=raw_text,
+        words=words
+    )
+
+    # Preserve all previously accepted recovery paths.
+    if cell["recovery_status"] != "needs_review":
+
+        return cell
+
+    recovery_analysis = analyze_spatial_cell_recovery(
+        raw_text=cell["raw_text"],
+        recovered_text=cell["recovered_text"],
+        words=words,
+        cell_bbox=bbox
+    )
+
+    cell["recovery_analysis"] = recovery_analysis
+
+    if recovery_analysis["decision"] == (
+        "spatial_punctuation_recovery"
+    ):
+
+        cell["text"] = cell["recovered_text"]
+
+        cell["recovery_status"] = (
+            "spatial_punctuation_recovery"
+        )
+
+    return cell
 
 
 def build_table_candidate(

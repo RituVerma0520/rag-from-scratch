@@ -1254,3 +1254,250 @@ def test_adaptive_preserves_strategy():
     )
 
     assert page.find_tables.call_count == 2
+
+
+from src.ingestion.table_extractor import (
+    validate_cell_word_geometry,
+    analyze_spatial_cell_recovery,
+    build_cell_record
+)
+
+
+def make_recovery_words(texts):
+
+    words = []
+
+    cursor = 10.0
+
+    for index, text in enumerate(texts):
+
+        width = len(text) * 5.0
+
+        words.append({
+            "word_id": f"recovery_word{index}",
+
+            "document_id": "doc",
+
+            "page_number": 1,
+
+            "text": text,
+
+            "bbox": [
+                cursor,
+                10.0,
+                cursor + width,
+                20.0
+            ],
+
+            "block_index": 0,
+
+            "line_index": 0,
+
+            "word_index": index
+        })
+
+        cursor += width + 3.0
+
+    return words
+
+
+def test_recovery_geometry_valid():
+
+    words = make_recovery_words([
+        "Fluid",
+        "balance,",
+        "nerve",
+        "transmission"
+    ])
+
+    result = validate_cell_word_geometry(
+        words,
+        [0, 0, 400, 30]
+    )
+
+    assert result["passed"]
+
+    assert result["visual_line_count"] == 1
+
+
+def test_recovery_duplicate_words_rejected():
+
+    words = make_recovery_words([
+        "Fluid",
+        "balance"
+    ])
+
+    words[1]["word_id"] = words[0]["word_id"]
+
+    result = validate_cell_word_geometry(
+        words,
+        [0, 0, 400, 30]
+    )
+
+    assert not result["passed"]
+
+
+def test_recovery_outside_cell_rejected():
+
+    words = make_recovery_words([
+        "Fluid",
+        "balance"
+    ])
+
+    words[1]["bbox"] = [
+        500, 10, 540, 20
+    ]
+
+    result = validate_cell_word_geometry(
+        words,
+        [0, 0, 400, 30]
+    )
+
+    assert not result["passed"]
+
+
+def test_recovery_overlapping_words_rejected():
+
+    words = make_recovery_words([
+        "Fluid",
+        "balance"
+    ])
+
+    words[1]["bbox"] = words[0]["bbox"]
+
+    result = validate_cell_word_geometry(
+        words,
+        [0, 0, 400, 30]
+    )
+
+    assert not result["passed"]
+
+
+def test_comma_relocation_recovery():
+
+    words = make_recovery_words([
+        "Fluid",
+        "balance,",
+        "nerve",
+        "transmission"
+    ])
+
+    result = analyze_spatial_cell_recovery(
+        raw_text="Fluidbalance nervetransmission ,",
+
+        recovered_text=(
+            "Fluid balance, nerve transmission"
+        ),
+
+        words=words,
+
+        cell_bbox=[0, 0, 400, 30]
+    )
+
+    assert result["decision"] == (
+        "spatial_punctuation_recovery"
+    )
+
+    assert result["same_character_inventory"]
+
+    assert not result["same_character_sequence"]
+
+
+def test_complex_reordering_requires_review():
+
+    words = make_recovery_words([
+        "Iron",
+        "supports",
+        "health"
+    ])
+
+    result = analyze_spatial_cell_recovery(
+        raw_text="Iron health supports",
+
+        recovered_text="Iron supports health",
+
+        words=words,
+
+        cell_bbox=[0, 0, 400, 30]
+    )
+
+    assert result["same_character_inventory"]
+
+    assert result["decision"] == "needs_review"
+
+
+def test_decimal_relocation_requires_review():
+
+    words = make_recovery_words([
+        "3.5",
+        "mg"
+    ])
+
+    result = analyze_spatial_cell_recovery(
+        raw_text="35. mg",
+
+        recovered_text="3.5 mg",
+
+        words=words,
+
+        cell_bbox=[0, 0, 400, 30]
+    )
+
+    assert result["decision"] == "needs_review"
+
+
+def test_character_loss_requires_review():
+
+    words = make_recovery_words([
+        "Fluid",
+        "balance"
+    ])
+
+    result = analyze_spatial_cell_recovery(
+        raw_text="Fluid balances",
+
+        recovered_text="Fluid balance",
+
+        words=words,
+
+        cell_bbox=[0, 0, 400, 30]
+    )
+
+    assert not result["same_character_inventory"]
+
+    assert result["decision"] == "needs_review"
+
+
+def test_cell_record_punctuation_recovery():
+
+    words = make_recovery_words([
+        "Fluid",
+        "balance,",
+        "nerve",
+        "transmission"
+    ])
+
+    cell = build_cell_record(
+        row_index=2,
+
+        column_index=1,
+
+        bbox=[0, 0, 400, 30],
+
+        raw_text="Fluidbalance nervetransmission ,",
+
+        words=words
+    )
+
+    assert cell["text"] == (
+        "Fluid balance, nerve transmission"
+    )
+
+    assert cell["recovery_status"] == (
+        "spatial_punctuation_recovery"
+    )
+
+    assert cell["raw_text"] == (
+        "Fluidbalance nervetransmission ,"
+    )
+
