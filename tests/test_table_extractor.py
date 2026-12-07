@@ -5,6 +5,8 @@ from copy import deepcopy
 
 import pymupdf
 import pytest
+from types import SimpleNamespace
+from unittest.mock import Mock
 
 from src.ingestion.table_extractor import (
     bbox_area,
@@ -1034,3 +1036,221 @@ def test_nonconsecutive_pages():
     assert result["statistics"] == {
         "unresolved": 1
     }
+
+
+from src.ingestion.table_extractor import (
+    find_tables_adaptively
+)
+
+
+def make_mock_table_finder(
+    candidate_count
+):
+
+    return SimpleNamespace(
+        tables=[
+            object()
+            for _ in range(candidate_count)
+        ]
+    )
+
+
+def test_adaptive_geometry_success():
+
+    page = Mock()
+
+    page.find_tables.return_value = (
+        make_mock_table_finder(1)
+    )
+
+    result = find_tables_adaptively(
+        page,
+        strategy="lines"
+    )
+
+    assert result["detection_available"]
+
+    assert result["selected_use_layout"] is False
+
+    assert result["fallback_used"] is False
+
+    assert len(result["attempts"]) == 1
+
+    assert len(result["finder"].tables) == 1
+
+    page.find_tables.assert_called_once_with(
+        strategy="lines",
+        use_layout=False
+    )
+
+
+def test_adaptive_layout_fallback():
+
+    page = Mock()
+
+    page.find_tables.side_effect = [
+        make_mock_table_finder(0),
+        make_mock_table_finder(1)
+    ]
+
+    result = find_tables_adaptively(
+        page,
+        strategy="lines"
+    )
+
+    assert result["detection_available"]
+
+    assert result["selected_use_layout"] is True
+
+    assert result["fallback_used"] is True
+
+    assert len(result["attempts"]) == 2
+
+    assert result["attempts"][0][
+        "candidate_count"
+    ] == 0
+
+    assert result["attempts"][1][
+        "candidate_count"
+    ] == 1
+
+
+def test_adaptive_no_tables():
+
+    page = Mock()
+
+    page.find_tables.side_effect = [
+        make_mock_table_finder(0),
+        make_mock_table_finder(0)
+    ]
+
+    result = find_tables_adaptively(
+        page
+    )
+
+    assert result["detection_available"]
+
+    assert result["selected_use_layout"] is None
+
+    assert result["fallback_used"]
+
+    assert len(result["finder"].tables) == 0
+
+    assert len(result["attempts"]) == 2
+
+
+def test_adaptive_geometry_exception_recovered():
+
+    page = Mock()
+
+    page.find_tables.side_effect = [
+        RuntimeError("Geometry detection failed"),
+        make_mock_table_finder(1)
+    ]
+
+    result = find_tables_adaptively(
+        page
+    )
+
+    assert result["detection_available"]
+
+    assert result["selected_use_layout"] is True
+
+    assert result["attempts"][0][
+        "status"
+    ] == "failed"
+
+    assert result["attempts"][1][
+        "status"
+    ] == "completed"
+
+
+def test_adaptive_all_attempts_failed():
+
+    page = Mock()
+
+    page.find_tables.side_effect = [
+        RuntimeError("Geometry failed"),
+        RuntimeError("Layout failed")
+    ]
+
+    result = find_tables_adaptively(
+        page
+    )
+
+    assert not result["detection_available"]
+
+    assert result["finder"] is None
+
+    assert len(result["attempts"]) == 2
+
+    assert all(
+
+        attempt["status"] == "failed"
+
+        for attempt in result["attempts"]
+
+    )
+
+
+def test_adaptive_incomplete_detection():
+
+    page = Mock()
+
+    page.find_tables.side_effect = [
+        make_mock_table_finder(0),
+        RuntimeError("Layout failed")
+    ]
+
+    result = find_tables_adaptively(
+        page
+    )
+
+    assert not result["detection_available"]
+
+    assert result["finder"] is None
+
+
+def test_adaptive_failed_geometry_empty_layout():
+
+    page = Mock()
+
+    page.find_tables.side_effect = [
+        RuntimeError("Geometry failed"),
+        make_mock_table_finder(0)
+    ]
+
+    result = find_tables_adaptively(
+        page
+    )
+
+    assert not result["detection_available"]
+
+    assert result["finder"] is None
+
+
+def test_adaptive_preserves_strategy():
+
+    page = Mock()
+
+    page.find_tables.side_effect = [
+        make_mock_table_finder(0),
+        make_mock_table_finder(1)
+    ]
+
+    result = find_tables_adaptively(
+        page,
+        strategy="lines_strict"
+    )
+
+    assert result["detection_available"]
+
+    assert all(
+
+        attempt["strategy"] == "lines_strict"
+
+        for attempt in result["attempts"]
+
+    )
+
+    assert page.find_tables.call_count == 2

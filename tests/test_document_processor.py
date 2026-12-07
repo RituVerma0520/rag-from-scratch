@@ -308,3 +308,65 @@ def test_duplicate_page_records(
             page,
             page
         ])
+
+
+from pathlib import Path
+
+
+def test_human_nutrition_table_regression():
+
+    pdf_path = Path(
+        "data/raw/human_nutrition.pdf"
+    )
+
+    if not pdf_path.is_file():
+
+        pytest.skip(
+            "Human Nutrition reference PDF unavailable"
+        )
+
+    result = process_pdf_document(
+        pdf_path=pdf_path,
+
+        document_id="human_nutrition",
+
+        start_page=50,
+
+        end_page=54
+    )
+
+    assert result["source_conservation"]["passed"]
+
+    assert result["statistics"]["raw_span_count"] == 176
+
+    assert result["statistics"]["table_count"] == 3
+
+    assert result["statistics"]["table_cell_count"] == 82
+
+    distribution = result["statistics"][
+        "span_distribution"
+    ]
+
+    assert distribution["prose_spans"] == 81
+
+    assert distribution["table_spans"] == 95
+
+    actual_tables = [
+
+        (
+            table["page_number"],
+
+            table["row_count"],
+
+            table["column_count"]
+        )
+
+        for table in result["tables"]
+
+    ]
+
+    assert actual_tables == [
+        (51, 19, 2),
+        (53, 16, 2),
+        (54, 6, 2)
+    ]

@@ -776,10 +776,20 @@ def detect_page_table_candidates(
 
         try:
 
-            finder = page.find_tables(
-                strategy=strategy,
-                use_layout=False
+            adaptive_result = find_tables_adaptively(
+                page=page,
+                strategy=strategy
             )
+
+            if not adaptive_result["detection_available"]:
+
+                raise RuntimeError(
+                    "Adaptive table detection incomplete: "
+                    f"{adaptive_result['attempts']}"
+                )
+
+            finder = adaptive_result["finder"]
+
 
             strategy_candidates = [
 
@@ -1976,3 +1986,98 @@ def associate_table_captions(
         )
     }
 
+
+def find_tables_adaptively(
+    page,
+    strategy: str = "lines"
+) -> dict:
+    """Detect tables using geometry-first layout fallback."""
+
+    attempts = []
+
+    finder = None
+
+    for use_layout in (False, True):
+
+        try:
+
+            finder = page.find_tables(
+                strategy=strategy,
+                use_layout=use_layout
+            )
+
+            candidate_count = len(
+                finder.tables
+            )
+
+            attempts.append({
+                "strategy": strategy,
+
+                "use_layout": use_layout,
+
+                "status": "completed",
+
+                "candidate_count": candidate_count,
+
+                "error": None
+            })
+
+            if candidate_count > 0:
+
+                return {
+                    "finder": finder,
+
+                    "detection_available": True,
+
+                    "selected_use_layout": use_layout,
+
+                    "fallback_used": use_layout,
+
+                    "attempts": attempts
+                }
+
+        except Exception as error:
+
+            attempts.append({
+                "strategy": strategy,
+
+                "use_layout": use_layout,
+
+                "status": "failed",
+
+                "candidate_count": None,
+
+                "error": (
+                    f"{type(error).__name__}: "
+                    f"{error}"
+                )
+            })
+
+    # Neither detector found a table.
+    # Distinguish successful empty detection
+    # from an incomplete detection attempt.
+    all_attempts_completed = all(
+
+        attempt["status"] == "completed"
+
+        for attempt in attempts
+
+    )
+
+    return {
+        "finder": (
+            finder
+            if all_attempts_completed
+            else None
+        ),
+
+        "detection_available": (
+            all_attempts_completed
+        ),
+
+        "selected_use_layout": None,
+
+        "fallback_used": True,
+
+        "attempts": attempts
+    }
