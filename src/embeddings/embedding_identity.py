@@ -9,7 +9,9 @@ from hashlib import sha256
 from src.embeddings.model_loader import (
     EmbeddingModelBundle
 )
-
+from src.embeddings.model_profiles import (
+    EmbeddingModelProfile
+)
 
 EMBEDDING_PIPELINE_VERSION = "1.0.0"
 
@@ -119,3 +121,49 @@ def calculate_embedding_fingerprint(
     return sha256(
         canonical_identity.encode("utf-8")
     ).hexdigest()
+
+
+def build_profile_embedding_identity(
+    bundle: EmbeddingModelBundle,
+    profile: EmbeddingModelProfile
+) -> dict:
+    """Build an embedding identity including input conventions."""
+
+    identity = build_embedding_identity(
+        bundle
+    )
+
+    expected_settings = {
+        "model_name": profile.model_name,
+        "model_revision": profile.model_revision,
+        "embedding_dimension": profile.embedding_dimension,
+        "max_input_tokens": profile.max_input_tokens,
+        "pooling_strategy": profile.pooling_strategy,
+        "normalize_embeddings": profile.normalize_embeddings
+    }
+
+    for key, expected in expected_settings.items():
+
+        actual = identity.get(key)
+
+        if actual != expected:
+
+            raise ValueError(
+                f"Model profile mismatch for {key}: "
+                f"expected {expected}, got {actual}"
+            )
+
+    return {
+        **identity,
+
+        "identity_schema_version": "2.0.0",
+
+        "model_profile": profile.profile_name,
+
+        "input_formatting": {
+            "policy_version": "1.0.0",
+            "query_prefix": profile.query_prefix,
+            "passage_prefix": profile.passage_prefix,
+            "preserve_input_whitespace": True
+        }
+    }
