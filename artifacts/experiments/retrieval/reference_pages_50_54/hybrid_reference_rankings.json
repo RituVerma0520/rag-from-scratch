@@ -1,0 +1,1021 @@
+{
+  "schema_version": 1,
+  "document_id": "human_nutrition",
+  "page_range": [
+    50,
+    54
+  ],
+  "query_count": 25,
+  "parent_chunk_count": 12,
+  "retrieval_approach": "Hybrid normalized BM25",
+  "queries": [
+    {
+      "query_id": "Q001",
+      "query": "Which nutrients help maintain strong bones?",
+      "category": "multi_evidence",
+      "relevance": {
+        "human_nutrition_table_4e4af6cc1827c54d575e3081": 2,
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q002",
+      "query": "What is the function of calcium?",
+      "category": "direct_factual",
+      "relevance": {
+        "human_nutrition_table_4e4af6cc1827c54d575e3081": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        }
+      ]
+    },
+    {
+      "query_id": "Q003",
+      "query": "Bone and teeth health maintenance",
+      "category": "exact_phrase",
+      "relevance": {
+        "human_nutrition_table_4e4af6cc1827c54d575e3081": 2,
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        }
+      ]
+    },
+    {
+      "query_id": "Q004",
+      "query": "What is the role of vitamin D?",
+      "category": "direct_factual",
+      "relevance": {
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_68f50f89e6aeec0e6a4791ab",
+          "chunk_index": 9,
+          "text_sha256": "13e581598ec49871c1d351df119478dd1c78d49ad4428dda68aff2e696da31f5"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_e3be8771fbbc191da1915a5f",
+          "chunk_index": 7,
+          "text_sha256": "addd0ecf1c1e5253e60dc0b1d4962de0f8f34fe4d903c5b5bdcae83bbd7c0722"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        }
+      ]
+    },
+    {
+      "query_id": "Q005",
+      "query": "Which nutrient helps regulate body temperature?",
+      "category": "semantic",
+      "relevance": {
+        "human_nutrition_prose_d1e7dd5ced6f4431d91875eb": 2,
+        "human_nutrition_table_63e1a8074d917ea06858c515": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        }
+      ]
+    },
+    {
+      "query_id": "Q006",
+      "query": "What elements make up a molecule of water?",
+      "category": "direct_factual",
+      "relevance": {
+        "human_nutrition_prose_d1e7dd5ced6f4431d91875eb": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        }
+      ]
+    },
+    {
+      "query_id": "Q007",
+      "query": "How many essential minerals and vitamins are there?",
+      "category": "direct_factual",
+      "relevance": {
+        "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        }
+      ]
+    },
+    {
+      "query_id": "Q008",
+      "query": "What percentage of body weight consists of water?",
+      "category": "direct_factual",
+      "relevance": {
+        "human_nutrition_prose_d1e7dd5ced6f4431d91875eb": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        }
+      ]
+    },
+    {
+      "query_id": "Q009",
+      "query": "What is the average daily water consumption from food and drink?",
+      "category": "direct_factual",
+      "relevance": {
+        "human_nutrition_prose_d1e7dd5ced6f4431d91875eb": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        }
+      ]
+    },
+    {
+      "query_id": "Q010",
+      "query": "Do nutrients needed in small amounts directly provide calories?",
+      "category": "semantic",
+      "relevance": {
+        "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q011",
+      "query": "Which nutrient carries useful substances and removes waste?",
+      "category": "semantic",
+      "relevance": {
+        "human_nutrition_prose_d1e7dd5ced6f4431d91875eb": 2,
+        "human_nutrition_table_63e1a8074d917ea06858c515": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        }
+      ]
+    },
+    {
+      "query_id": "Q012",
+      "query": "Which nutrient supplies stored energy and protects organs through insulation?",
+      "category": "semantic",
+      "relevance": {
+        "human_nutrition_table_63e1a8074d917ea06858c515": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        }
+      ]
+    },
+    {
+      "query_id": "Q013",
+      "query": "What substances accelerate chemical reactions in the human body?",
+      "category": "semantic",
+      "relevance": {
+        "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_69231e72cb1d5fd18b58d40d",
+          "chunk_index": 11,
+          "text_sha256": "355be3d7d952936592e1f88002aa5099e37af6cf4dce937d09ef6c94efce3b4e"
+        }
+      ]
+    },
+    {
+      "query_id": "Q014",
+      "query": "What are the major functions of chloride?",
+      "category": "table_specific",
+      "relevance": {
+        "human_nutrition_table_4e4af6cc1827c54d575e3081": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_e3be8771fbbc191da1915a5f",
+          "chunk_index": 7,
+          "text_sha256": "addd0ecf1c1e5253e60dc0b1d4962de0f8f34fe4d903c5b5bdcae83bbd7c0722"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        }
+      ]
+    },
+    {
+      "query_id": "Q015",
+      "query": "Which macromineral contributes to acid-base balance?",
+      "category": "table_specific",
+      "relevance": {
+        "human_nutrition_table_4e4af6cc1827c54d575e3081": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        }
+      ]
+    },
+    {
+      "query_id": "Q016",
+      "query": "What are the major functions of vitamin E?",
+      "category": "table_specific",
+      "relevance": {
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_e3be8771fbbc191da1915a5f",
+          "chunk_index": 7,
+          "text_sha256": "addd0ecf1c1e5253e60dc0b1d4962de0f8f34fe4d903c5b5bdcae83bbd7c0722"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        }
+      ]
+    },
+    {
+      "query_id": "Q017",
+      "query": "Which fat-soluble vitamin supports vision and reproduction?",
+      "category": "table_specific",
+      "relevance": {
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_e3be8771fbbc191da1915a5f",
+          "chunk_index": 7,
+          "text_sha256": "addd0ecf1c1e5253e60dc0b1d4962de0f8f34fe4d903c5b5bdcae83bbd7c0722"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_68f50f89e6aeec0e6a4791ab",
+          "chunk_index": 9,
+          "text_sha256": "13e581598ec49871c1d351df119478dd1c78d49ad4428dda68aff2e696da31f5"
+        }
+      ]
+    },
+    {
+      "query_id": "Q018",
+      "query": "Which nutrient is needed for hormone and enzyme production?",
+      "category": "table_specific",
+      "relevance": {
+        "human_nutrition_table_63e1a8074d917ea06858c515": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        }
+      ]
+    },
+    {
+      "query_id": "Q019",
+      "query": "Which macromineral and fat-soluble vitamin support blood clotting?",
+      "category": "multi_evidence",
+      "relevance": {
+        "human_nutrition_table_4e4af6cc1827c54d575e3081": 2,
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_e3be8771fbbc191da1915a5f",
+          "chunk_index": 7,
+          "text_sha256": "addd0ecf1c1e5253e60dc0b1d4962de0f8f34fe4d903c5b5bdcae83bbd7c0722"
+        }
+      ]
+    },
+    {
+      "query_id": "Q020",
+      "query": "Which vitamins and nutrients contribute to immune system function?",
+      "category": "multi_evidence",
+      "relevance": {
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2,
+        "human_nutrition_table_63e1a8074d917ea06858c515": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        }
+      ]
+    },
+    {
+      "query_id": "Q021",
+      "query": "Explain how water supports transport and temperature maintenance.",
+      "category": "multi_evidence",
+      "relevance": {
+        "human_nutrition_prose_d1e7dd5ced6f4431d91875eb": 2,
+        "human_nutrition_table_63e1a8074d917ea06858c515": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_prose_d1e7dd5ced6f4431d91875eb",
+          "chunk_index": 0,
+          "text_sha256": "ccb551d428253d53195ae870c32602af6b762883a1d758f74c776e914054f0df"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        }
+      ]
+    },
+    {
+      "query_id": "Q022",
+      "query": "What are the functions of calcium and vitamin K?",
+      "category": "multi_evidence",
+      "relevance": {
+        "human_nutrition_table_4e4af6cc1827c54d575e3081": 2,
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_e3be8771fbbc191da1915a5f",
+          "chunk_index": 7,
+          "text_sha256": "addd0ecf1c1e5253e60dc0b1d4962de0f8f34fe4d903c5b5bdcae83bbd7c0722"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        }
+      ]
+    },
+    {
+      "query_id": "Q023",
+      "query": "Cell membrane protection",
+      "category": "exact_phrase",
+      "relevance": {
+        "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_d28939616cc0421bdcc5fefc",
+          "chunk_index": 8,
+          "text_sha256": "dab20b448358e38c76ec1cec1bb75c917906624a84daae8dc76bed48a611420d"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_prose_c333ef93b9e701c75e7cbd99",
+          "chunk_index": 4,
+          "text_sha256": "9ec5ed698fc2e438e382b5197bb0a2fd218d473ebc68e7a92c5a9a40658e0782"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_prose_d0cf58faf42285dd131d1f4b",
+          "chunk_index": 5,
+          "text_sha256": "fcc038d1ef19d6c28b28ced1fab191183d43a316e151e7dbe4f0da0eff04dc07"
+        }
+      ]
+    },
+    {
+      "query_id": "Q024",
+      "query": "Fluid balance, stomach acid production",
+      "category": "exact_phrase",
+      "relevance": {
+        "human_nutrition_table_4e4af6cc1827c54d575e3081": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_e3be8771fbbc191da1915a5f",
+          "chunk_index": 7,
+          "text_sha256": "addd0ecf1c1e5253e60dc0b1d4962de0f8f34fe4d903c5b5bdcae83bbd7c0722"
+        }
+      ]
+    },
+    {
+      "query_id": "Q025",
+      "query": "Cofactors and coenzymes in energy production",
+      "category": "exact_terminology",
+      "relevance": {
+        "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a": 2
+      },
+      "expected_top_five": [
+        {
+          "rank": 1,
+          "chunk_id": "human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a",
+          "chunk_index": 1,
+          "text_sha256": "fdf4e33e18c8ebd5d367ebdb1581cadfda2196fc4ac76f9d43212fb8985f39e0"
+        },
+        {
+          "rank": 2,
+          "chunk_id": "human_nutrition_table_2c55efbab9b5e6d52bbb9422",
+          "chunk_index": 6,
+          "text_sha256": "cf3d1231d646dcdf7cfa819be875eb6d48ac8614c1276b1e556c0be7ec5e349a"
+        },
+        {
+          "rank": 3,
+          "chunk_id": "human_nutrition_table_660a38365eb19d9a02e351c9",
+          "chunk_index": 3,
+          "text_sha256": "07f0b83c6cf28f0561718cf940ccabb5f933071895f638ecf8c63571a895f5a1"
+        },
+        {
+          "rank": 4,
+          "chunk_id": "human_nutrition_table_4e4af6cc1827c54d575e3081",
+          "chunk_index": 2,
+          "text_sha256": "832bffc258ece41e74e42647ff4c59e5661218ef1b603ac76ba4e272e9f03cb4"
+        },
+        {
+          "rank": 5,
+          "chunk_id": "human_nutrition_table_63e1a8074d917ea06858c515",
+          "chunk_index": 10,
+          "text_sha256": "d8cdbc6aa09172e1fb01f9b0eeee4542cccae00e2f4c6edc78bf603da46e4e09"
+        }
+      ]
+    }
+  ]
+}

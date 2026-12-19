@@ -236,3 +236,19 @@ indexes/
 
 # Generated document processing outputs
 data/processed/
+
+# Retrieval migration temporary files
+artifacts/**/notebook_retrieval_functions.txt
+
+# Generated model and embedding artifacts
+artifacts/**/*.pt
+artifacts/**/*.pth
+artifacts/**/*.safetensors
+artifacts/**/*.npy
+artifacts/**/*.npz
+artifacts/**/*.faiss
+
+# Generated vector indexes
+artifacts/indexes/
+artifacts/embeddings/
+

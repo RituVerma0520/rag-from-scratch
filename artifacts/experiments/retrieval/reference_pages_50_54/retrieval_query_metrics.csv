@@ -1,0 +1,451 @@
+approach,query_id,query,category,split,k,precision,recall,mrr,ndcg
+E5,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,1,0.0,0.0,0.0,0.0
+E5,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,3,0.6666666666666666,1.0,0.5,0.6934264036172708
+E5,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,5,0.4,1.0,0.5,0.6934264036172708
+E5,Q002,What is the function of calcium?,direct_factual,development,1,1.0,1.0,1.0,1.0
+E5,Q002,What is the function of calcium?,direct_factual,development,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q002,What is the function of calcium?,direct_factual,development,5,0.2,1.0,1.0,1.0
+E5,Q003,Bone and teeth health maintenance,exact_phrase,development,1,0.0,0.0,0.0,0.0
+E5,Q003,Bone and teeth health maintenance,exact_phrase,development,3,0.6666666666666666,1.0,0.5,0.6934264036172708
+E5,Q003,Bone and teeth health maintenance,exact_phrase,development,5,0.4,1.0,0.5,0.6934264036172708
+E5,Q004,What is the role of vitamin D?,direct_factual,development,1,1.0,1.0,1.0,1.0
+E5,Q004,What is the role of vitamin D?,direct_factual,development,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q004,What is the role of vitamin D?,direct_factual,development,5,0.2,1.0,1.0,1.0
+E5,Q005,Which nutrient helps regulate body temperature?,semantic,development,1,1.0,0.5,1.0,1.0
+E5,Q005,Which nutrient helps regulate body temperature?,semantic,development,3,0.6666666666666666,1.0,1.0,1.0
+E5,Q005,Which nutrient helps regulate body temperature?,semantic,development,5,0.4,1.0,1.0,1.0
+E5,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,1,1.0,0.5,1.0,1.0
+E5,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,3,0.3333333333333333,0.5,1.0,0.6131471927654584
+E5,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,5,0.4,1.0,1.0,0.8503449055347546
+E5,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,1,0.0,0.0,0.0,0.0
+E5,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,3,0.0,0.0,0.0,0.0
+E5,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,5,0.0,0.0,0.0,0.0
+E5,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+E5,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,3,0.3333333333333333,0.5,1.0,0.6131471927654584
+E5,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,0.8772153153380493
+E5,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+E5,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,0.9197207891481876
+E5,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,0.9197207891481876
+E5,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+E5,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+E5,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+E5,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+E5,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+E5,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+E5,Q023,Cell membrane protection,exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q023,Cell membrane protection,exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q023,Cell membrane protection,exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+E5,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+E5,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+E5,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,1,0.0,0.0,0.0,0.0
+E5,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,3,0.3333333333333333,1.0,0.3333333333333333,0.5
+E5,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,5,0.2,1.0,0.3333333333333333,0.5
+BM25 original,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,1,0.0,0.0,0.0,0.0
+BM25 original,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,3,0.0,0.0,0.0,0.0
+BM25 original,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,5,0.0,0.0,0.0,0.0
+BM25 original,Q002,What is the function of calcium?,direct_factual,development,1,0.0,0.0,0.0,0.0
+BM25 original,Q002,What is the function of calcium?,direct_factual,development,3,0.0,0.0,0.0,0.0
+BM25 original,Q002,What is the function of calcium?,direct_factual,development,5,0.0,0.0,0.0,0.0
+BM25 original,Q003,Bone and teeth health maintenance,exact_phrase,development,1,1.0,0.5,1.0,1.0
+BM25 original,Q003,Bone and teeth health maintenance,exact_phrase,development,3,0.6666666666666666,1.0,1.0,1.0
+BM25 original,Q003,Bone and teeth health maintenance,exact_phrase,development,5,0.4,1.0,1.0,1.0
+BM25 original,Q004,What is the role of vitamin D?,direct_factual,development,1,0.0,0.0,0.0,0.0
+BM25 original,Q004,What is the role of vitamin D?,direct_factual,development,3,0.0,0.0,0.0,0.0
+BM25 original,Q004,What is the role of vitamin D?,direct_factual,development,5,0.0,0.0,0.0,0.0
+BM25 original,Q005,Which nutrient helps regulate body temperature?,semantic,development,1,1.0,0.5,1.0,1.0
+BM25 original,Q005,Which nutrient helps regulate body temperature?,semantic,development,3,0.6666666666666666,1.0,1.0,1.0
+BM25 original,Q005,Which nutrient helps regulate body temperature?,semantic,development,5,0.4,1.0,1.0,1.0
+BM25 original,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,1,0.0,0.0,0.0,0.0
+BM25 original,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,3,0.3333333333333333,1.0,0.5,0.6309297535714574
+BM25 original,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,5,0.2,1.0,0.5,0.6309297535714574
+BM25 original,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,1,1.0,0.5,1.0,1.0
+BM25 original,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,3,0.3333333333333333,0.5,1.0,0.6131471927654584
+BM25 original,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,5,0.2,0.5,1.0,0.6131471927654584
+BM25 original,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,1,0.0,0.0,0.0,0.0
+BM25 original,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,3,0.0,0.0,0.0,0.0
+BM25 original,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,5,0.0,0.0,0.0,0.0
+BM25 original,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,1,0.0,0.0,0.0,0.0
+BM25 original,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,3,0.0,0.0,0.0,0.0
+BM25 original,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,5,0.0,0.0,0.0,0.0
+BM25 original,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+BM25 original,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,0.9197207891481876
+BM25 original,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,0.9197207891481876
+BM25 original,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,1,0.0,0.0,0.0,0.0
+BM25 original,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,0.5,0.6934264036172708
+BM25 original,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,5,0.4,1.0,0.5,0.6934264036172708
+BM25 original,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+BM25 original,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+BM25 original,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+BM25 original,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,1,0.0,0.0,0.0,0.0
+BM25 original,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,3,0.0,0.0,0.0,0.0
+BM25 original,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,5,0.0,0.0,0.0,0.0
+BM25 original,Q023,Cell membrane protection,exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q023,Cell membrane protection,exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q023,Cell membrane protection,exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 original,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 original,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 original,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,1,0.0,0.0,0.0,0.0
+BM25 normalized,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,3,0.3333333333333333,0.5,0.3333333333333333,0.3065735963827292
+BM25 normalized,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,5,0.4,1.0,0.3333333333333333,0.5706417189553201
+BM25 normalized,Q002,What is the function of calcium?,direct_factual,development,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q002,What is the function of calcium?,direct_factual,development,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q002,What is the function of calcium?,direct_factual,development,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q003,Bone and teeth health maintenance,exact_phrase,development,1,1.0,0.5,1.0,1.0
+BM25 normalized,Q003,Bone and teeth health maintenance,exact_phrase,development,3,0.6666666666666666,1.0,1.0,1.0
+BM25 normalized,Q003,Bone and teeth health maintenance,exact_phrase,development,5,0.4,1.0,1.0,1.0
+BM25 normalized,Q004,What is the role of vitamin D?,direct_factual,development,1,0.0,0.0,0.0,0.0
+BM25 normalized,Q004,What is the role of vitamin D?,direct_factual,development,3,0.3333333333333333,1.0,0.5,0.6309297535714574
+BM25 normalized,Q004,What is the role of vitamin D?,direct_factual,development,5,0.2,1.0,0.5,0.6309297535714574
+BM25 normalized,Q005,Which nutrient helps regulate body temperature?,semantic,development,1,1.0,0.5,1.0,1.0
+BM25 normalized,Q005,Which nutrient helps regulate body temperature?,semantic,development,3,0.6666666666666666,1.0,1.0,1.0
+BM25 normalized,Q005,Which nutrient helps regulate body temperature?,semantic,development,5,0.4,1.0,1.0,1.0
+BM25 normalized,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,1,0.0,0.0,0.0,0.0
+BM25 normalized,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,3,0.3333333333333333,1.0,0.5,0.6309297535714574
+BM25 normalized,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,5,0.2,1.0,0.5,0.6309297535714574
+BM25 normalized,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,1,1.0,0.5,1.0,1.0
+BM25 normalized,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,3,0.3333333333333333,0.5,1.0,0.6131471927654584
+BM25 normalized,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,5,0.2,0.5,1.0,0.6131471927654584
+BM25 normalized,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+BM25 normalized,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,0.9197207891481876
+BM25 normalized,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,0.9197207891481876
+BM25 normalized,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+BM25 normalized,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+BM25 normalized,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+BM25 normalized,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+BM25 normalized,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+BM25 normalized,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+BM25 normalized,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+BM25 normalized,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,0.9197207891481876
+BM25 normalized,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,0.9197207891481876
+BM25 normalized,Q023,Cell membrane protection,exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q023,Cell membrane protection,exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q023,Cell membrane protection,exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+BM25 normalized,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,1,1.0,1.0,1.0,1.0
+BM25 normalized,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+BM25 normalized,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,1,0.0,0.0,0.0,0.0
+Hybrid original BM25,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,3,0.0,0.0,0.0,0.0
+Hybrid original BM25,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,5,0.2,0.5,0.2,0.23719771276929622
+Hybrid original BM25,Q002,What is the function of calcium?,direct_factual,development,1,0.0,0.0,0.0,0.0
+Hybrid original BM25,Q002,What is the function of calcium?,direct_factual,development,3,0.3333333333333333,1.0,0.5,0.6309297535714574
+Hybrid original BM25,Q002,What is the function of calcium?,direct_factual,development,5,0.2,1.0,0.5,0.6309297535714574
+Hybrid original BM25,Q003,Bone and teeth health maintenance,exact_phrase,development,1,1.0,0.5,1.0,1.0
+Hybrid original BM25,Q003,Bone and teeth health maintenance,exact_phrase,development,3,0.6666666666666666,1.0,1.0,0.9197207891481876
+Hybrid original BM25,Q003,Bone and teeth health maintenance,exact_phrase,development,5,0.4,1.0,1.0,0.9197207891481876
+Hybrid original BM25,Q004,What is the role of vitamin D?,direct_factual,development,1,0.0,0.0,0.0,0.0
+Hybrid original BM25,Q004,What is the role of vitamin D?,direct_factual,development,3,0.3333333333333333,1.0,0.3333333333333333,0.5
+Hybrid original BM25,Q004,What is the role of vitamin D?,direct_factual,development,5,0.2,1.0,0.3333333333333333,0.5
+Hybrid original BM25,Q005,Which nutrient helps regulate body temperature?,semantic,development,1,1.0,0.5,1.0,1.0
+Hybrid original BM25,Q005,Which nutrient helps regulate body temperature?,semantic,development,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid original BM25,Q005,Which nutrient helps regulate body temperature?,semantic,development,5,0.4,1.0,1.0,1.0
+Hybrid original BM25,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid original BM25,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,3,0.3333333333333333,0.5,1.0,0.6131471927654584
+Hybrid original BM25,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,5,0.4,1.0,1.0,0.8503449055347546
+Hybrid original BM25,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,1,0.0,0.0,0.0,0.0
+Hybrid original BM25,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,3,0.3333333333333333,1.0,0.3333333333333333,0.5
+Hybrid original BM25,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,5,0.2,1.0,0.3333333333333333,0.5
+Hybrid original BM25,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,1,0.0,0.0,0.0,0.0
+Hybrid original BM25,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,0.5,0.6309297535714574
+Hybrid original BM25,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,5,0.2,1.0,0.5,0.6309297535714574
+Hybrid original BM25,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid original BM25,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,0.9197207891481876
+Hybrid original BM25,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,0.9197207891481876
+Hybrid original BM25,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,1,0.0,0.0,0.0,0.0
+Hybrid original BM25,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,0.5,0.6934264036172708
+Hybrid original BM25,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,5,0.4,1.0,0.5,0.6934264036172708
+Hybrid original BM25,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid original BM25,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid original BM25,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+Hybrid original BM25,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,1,0.0,0.0,0.0,0.0
+Hybrid original BM25,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,0.5,0.6934264036172708
+Hybrid original BM25,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,5,0.4,1.0,0.5,0.6934264036172708
+Hybrid original BM25,Q023,Cell membrane protection,exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q023,Cell membrane protection,exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q023,Cell membrane protection,exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid original BM25,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid original BM25,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid original BM25,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,1,0.0,0.0,0.0,0.0
+Hybrid normalized BM25,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,3,0.3333333333333333,0.5,0.5,0.3868528072345416
+Hybrid normalized BM25,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,5,0.4,1.0,0.5,0.6509209298071326
+Hybrid normalized BM25,Q002,What is the function of calcium?,direct_factual,development,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q002,What is the function of calcium?,direct_factual,development,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q002,What is the function of calcium?,direct_factual,development,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q003,Bone and teeth health maintenance,exact_phrase,development,1,1.0,0.5,1.0,1.0
+Hybrid normalized BM25,Q003,Bone and teeth health maintenance,exact_phrase,development,3,0.6666666666666666,1.0,1.0,0.9197207891481876
+Hybrid normalized BM25,Q003,Bone and teeth health maintenance,exact_phrase,development,5,0.4,1.0,1.0,0.9197207891481876
+Hybrid normalized BM25,Q004,What is the role of vitamin D?,direct_factual,development,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q004,What is the role of vitamin D?,direct_factual,development,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q004,What is the role of vitamin D?,direct_factual,development,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q005,Which nutrient helps regulate body temperature?,semantic,development,1,1.0,0.5,1.0,1.0
+Hybrid normalized BM25,Q005,Which nutrient helps regulate body temperature?,semantic,development,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid normalized BM25,Q005,Which nutrient helps regulate body temperature?,semantic,development,5,0.4,1.0,1.0,1.0
+Hybrid normalized BM25,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid normalized BM25,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,3,0.3333333333333333,0.5,1.0,0.6131471927654584
+Hybrid normalized BM25,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,5,0.4,1.0,1.0,0.8503449055347546
+Hybrid normalized BM25,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,1,0.0,0.0,0.0,0.0
+Hybrid normalized BM25,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,3,0.3333333333333333,1.0,0.3333333333333333,0.5
+Hybrid normalized BM25,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,5,0.2,1.0,0.3333333333333333,0.5
+Hybrid normalized BM25,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid normalized BM25,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,3,0.3333333333333333,0.5,1.0,0.6131471927654584
+Hybrid normalized BM25,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,0.8772153153380493
+Hybrid normalized BM25,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid normalized BM25,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid normalized BM25,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+Hybrid normalized BM25,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid normalized BM25,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid normalized BM25,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+Hybrid normalized BM25,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid normalized BM25,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid normalized BM25,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+Hybrid normalized BM25,Q023,Cell membrane protection,exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q023,Cell membrane protection,exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q023,Cell membrane protection,exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid normalized BM25,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid normalized BM25,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid normalized BM25,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,1,0.0,0.0,0.0,0.0
+Hybrid + Cross-Encoder,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,3,0.3333333333333333,0.5,0.3333333333333333,0.3065735963827292
+Hybrid + Cross-Encoder,Q001,Which nutrients help maintain strong bones?,multi_evidence,development,5,0.4,1.0,0.3333333333333333,0.5706417189553201
+Hybrid + Cross-Encoder,Q002,What is the function of calcium?,direct_factual,development,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q002,What is the function of calcium?,direct_factual,development,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q002,What is the function of calcium?,direct_factual,development,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q003,Bone and teeth health maintenance,exact_phrase,development,1,1.0,0.5,1.0,1.0
+Hybrid + Cross-Encoder,Q003,Bone and teeth health maintenance,exact_phrase,development,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q003,Bone and teeth health maintenance,exact_phrase,development,5,0.4,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q004,What is the role of vitamin D?,direct_factual,development,1,0.0,0.0,0.0,0.0
+Hybrid + Cross-Encoder,Q004,What is the role of vitamin D?,direct_factual,development,3,0.3333333333333333,1.0,0.5,0.6309297535714574
+Hybrid + Cross-Encoder,Q004,What is the role of vitamin D?,direct_factual,development,5,0.2,1.0,0.5,0.6309297535714574
+Hybrid + Cross-Encoder,Q005,Which nutrient helps regulate body temperature?,semantic,development,1,1.0,0.5,1.0,1.0
+Hybrid + Cross-Encoder,Q005,Which nutrient helps regulate body temperature?,semantic,development,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q005,Which nutrient helps regulate body temperature?,semantic,development,5,0.4,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q006,What elements make up a molecule of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q007,How many essential minerals and vitamins are there?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q008,What percentage of body weight consists of water?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q009,What is the average daily water consumption from food and drink?,direct_factual,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q010,Do nutrients needed in small amounts directly provide calories?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid + Cross-Encoder,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,3,0.6666666666666666,1.0,1.0,0.9197207891481876
+Hybrid + Cross-Encoder,Q011,Which nutrient carries useful substances and removes waste?,semantic,additional_evaluation,5,0.4,1.0,1.0,0.9197207891481876
+Hybrid + Cross-Encoder,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q012,Which nutrient supplies stored energy and protects organs through insulation?,semantic,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,1,0.0,0.0,0.0,0.0
+Hybrid + Cross-Encoder,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,3,0.3333333333333333,1.0,0.5,0.6309297535714574
+Hybrid + Cross-Encoder,Q013,What substances accelerate chemical reactions in the human body?,semantic,additional_evaluation,5,0.2,1.0,0.5,0.6309297535714574
+Hybrid + Cross-Encoder,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q014,What are the major functions of chloride?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q015,Which macromineral contributes to acid-base balance?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q016,What are the major functions of vitamin E?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q017,Which fat-soluble vitamin supports vision and reproduction?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q018,Which nutrient is needed for hormone and enzyme production?,table_specific,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,1,0.0,0.0,0.0,0.0
+Hybrid + Cross-Encoder,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,3,0.3333333333333333,0.5,0.5,0.3868528072345416
+Hybrid + Cross-Encoder,Q019,Which macromineral and fat-soluble vitamin support blood clotting?,multi_evidence,additional_evaluation,5,0.4,1.0,0.5,0.6240505200038378
+Hybrid + Cross-Encoder,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,1,0.0,0.0,0.0,0.0
+Hybrid + Cross-Encoder,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,0.5,0.6934264036172708
+Hybrid + Cross-Encoder,Q020,Which vitamins and nutrients contribute to immune system function?,multi_evidence,additional_evaluation,5,0.4,1.0,0.5,0.6934264036172708
+Hybrid + Cross-Encoder,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid + Cross-Encoder,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,3,0.6666666666666666,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q021,Explain how water supports transport and temperature maintenance.,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,1,1.0,0.5,1.0,1.0
+Hybrid + Cross-Encoder,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,3,0.3333333333333333,0.5,1.0,0.6131471927654584
+Hybrid + Cross-Encoder,Q022,What are the functions of calcium and vitamin K?,multi_evidence,additional_evaluation,5,0.4,1.0,1.0,0.8503449055347546
+Hybrid + Cross-Encoder,Q023,Cell membrane protection,exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q023,Cell membrane protection,exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q023,Cell membrane protection,exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q024,"Fluid balance, stomach acid production",exact_phrase,additional_evaluation,5,0.2,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,1,1.0,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,3,0.3333333333333333,1.0,1.0,1.0
+Hybrid + Cross-Encoder,Q025,Cofactors and coenzymes in energy production,exact_terminology,additional_evaluation,5,0.2,1.0,1.0,1.0
