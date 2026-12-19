@@ -1,0 +1,483 @@
+{
+  "schema_version": 1,
+  "token_pattern": "[a-z0-9]+(?:[-'][a-z0-9]+)*",
+  "regex_flags": 32,
+  "stop_words": [
+    "a",
+    "an",
+    "and",
+    "are",
+    "at",
+    "be",
+    "been",
+    "being",
+    "by",
+    "did",
+    "do",
+    "does",
+    "for",
+    "from",
+    "how",
+    "in",
+    "is",
+    "it",
+    "its",
+    "of",
+    "on",
+    "or",
+    "that",
+    "the",
+    "this",
+    "to",
+    "was",
+    "were",
+    "what",
+    "when",
+    "where",
+    "which",
+    "who"
+  ],
+  "stemmer_class": "PorterStemmer",
+  "stemmer_mode": "NLTK_EXTENSIONS",
+  "nltk_version": "3.10.4",
+  "cases": [
+    {
+      "text": "",
+      "original_tokens": [],
+      "normalized_tokens": [],
+      "original_count": 0,
+      "normalized_count": 0
+    },
+    {
+      "text": "   ",
+      "original_tokens": [],
+      "normalized_tokens": [],
+      "original_count": 0,
+      "normalized_count": 0
+    },
+    {
+      "text": "!!!",
+      "original_tokens": [],
+      "normalized_tokens": [],
+      "original_count": 0,
+      "normalized_count": 0
+    },
+    {
+      "text": "123",
+      "original_tokens": [
+        "123"
+      ],
+      "normalized_tokens": [
+        "123"
+      ],
+      "original_count": 1,
+      "normalized_count": 1
+    },
+    {
+      "text": "Vitamin B12",
+      "original_tokens": [
+        "vitamin",
+        "b12"
+      ],
+      "normalized_tokens": [
+        "vitamin",
+        "b12"
+      ],
+      "original_count": 2,
+      "normalized_count": 2
+    },
+    {
+      "text": "Vitamin B6 and B12",
+      "original_tokens": [
+        "vitamin",
+        "b6",
+        "and",
+        "b12"
+      ],
+      "normalized_tokens": [
+        "vitamin",
+        "b6",
+        "b12"
+      ],
+      "original_count": 4,
+      "normalized_count": 3
+    },
+    {
+      "text": "Fat-soluble vitamins",
+      "original_tokens": [
+        "fat-soluble",
+        "vitamins"
+      ],
+      "normalized_tokens": [
+        "fat-solubl",
+        "vitamin"
+      ],
+      "original_count": 2,
+      "normalized_count": 2
+    },
+    {
+      "text": "Water-soluble vitamins",
+      "original_tokens": [
+        "water-soluble",
+        "vitamins"
+      ],
+      "normalized_tokens": [
+        "water-solubl",
+        "vitamin"
+      ],
+      "original_count": 2,
+      "normalized_count": 2
+    },
+    {
+      "text": "Omega-3 fatty acids",
+      "original_tokens": [
+        "omega-3",
+        "fatty",
+        "acids"
+      ],
+      "normalized_tokens": [
+        "omega-3",
+        "fatti",
+        "acid"
+      ],
+      "original_count": 3,
+      "normalized_count": 3
+    },
+    {
+      "text": "Calcium-rich foods",
+      "original_tokens": [
+        "calcium-rich",
+        "foods"
+      ],
+      "normalized_tokens": [
+        "calcium-rich",
+        "food"
+      ],
+      "original_count": 2,
+      "normalized_count": 2
+    },
+    {
+      "text": "Bone and teeth health maintenance",
+      "original_tokens": [
+        "bone",
+        "and",
+        "teeth",
+        "health",
+        "maintenance"
+      ],
+      "normalized_tokens": [
+        "bone",
+        "teeth",
+        "health",
+        "mainten"
+      ],
+      "original_count": 5,
+      "normalized_count": 4
+    },
+    {
+      "text": "Bones, bones and bone.",
+      "original_tokens": [
+        "bones",
+        "bones",
+        "and",
+        "bone"
+      ],
+      "normalized_tokens": [
+        "bone",
+        "bone",
+        "bone"
+      ],
+      "original_count": 4,
+      "normalized_count": 3
+    },
+    {
+      "text": "Enzymes catalyze chemical reactions.",
+      "original_tokens": [
+        "enzymes",
+        "catalyze",
+        "chemical",
+        "reactions"
+      ],
+      "normalized_tokens": [
+        "enzym",
+        "catalyz",
+        "chemic",
+        "reaction"
+      ],
+      "original_count": 4,
+      "normalized_count": 4
+    },
+    {
+      "text": "Which nutrients help maintain strong bones?",
+      "original_tokens": [
+        "which",
+        "nutrients",
+        "help",
+        "maintain",
+        "strong",
+        "bones"
+      ],
+      "normalized_tokens": [
+        "nutrient",
+        "help",
+        "maintain",
+        "strong",
+        "bone"
+      ],
+      "original_count": 6,
+      "normalized_count": 5
+    },
+    {
+      "text": "Which vitamins are not fat-soluble?",
+      "original_tokens": [
+        "which",
+        "vitamins",
+        "are",
+        "not",
+        "fat-soluble"
+      ],
+      "normalized_tokens": [
+        "vitamin",
+        "not",
+        "fat-solubl"
+      ],
+      "original_count": 5,
+      "normalized_count": 3
+    },
+    {
+      "text": "Without water, chemical reactions cannot occur.",
+      "original_tokens": [
+        "without",
+        "water",
+        "chemical",
+        "reactions",
+        "cannot",
+        "occur"
+      ],
+      "normalized_tokens": [
+        "without",
+        "water",
+        "chemic",
+        "reaction",
+        "cannot",
+        "occur"
+      ],
+      "original_count": 6,
+      "normalized_count": 6
+    },
+    {
+      "text": "The recommended intake is 2.5 liters.",
+      "original_tokens": [
+        "the",
+        "recommended",
+        "intake",
+        "is",
+        "2",
+        "5",
+        "liters"
+      ],
+      "normalized_tokens": [
+        "recommend",
+        "intak",
+        "2",
+        "5",
+        "liter"
+      ],
+      "original_count": 7,
+      "normalized_count": 5
+    },
+    {
+      "text": "100 mg/day",
+      "original_tokens": [
+        "100",
+        "mg",
+        "day"
+      ],
+      "normalized_tokens": [
+        "100",
+        "mg",
+        "day"
+      ],
+      "original_count": 3,
+      "normalized_count": 3
+    },
+    {
+      "text": "10% calcium",
+      "original_tokens": [
+        "10",
+        "calcium"
+      ],
+      "normalized_tokens": [
+        "10",
+        "calcium"
+      ],
+      "original_count": 2,
+      "normalized_count": 2
+    },
+    {
+      "text": "Ca²⁺ and Mg²⁺",
+      "original_tokens": [
+        "ca",
+        "and",
+        "mg"
+      ],
+      "normalized_tokens": [
+        "ca",
+        "mg"
+      ],
+      "original_count": 3,
+      "normalized_count": 2
+    },
+    {
+      "text": "α-carotene",
+      "original_tokens": [
+        "carotene"
+      ],
+      "normalized_tokens": [
+        "caroten"
+      ],
+      "original_count": 1,
+      "normalized_count": 1
+    },
+    {
+      "text": "Vitamin-D",
+      "original_tokens": [
+        "vitamin-d"
+      ],
+      "normalized_tokens": [
+        "vitamin-d"
+      ],
+      "original_count": 1,
+      "normalized_count": 1
+    },
+    {
+      "text": "vitamin_d",
+      "original_tokens": [
+        "vitamin",
+        "d"
+      ],
+      "normalized_tokens": [
+        "vitamin",
+        "d"
+      ],
+      "original_count": 2,
+      "normalized_count": 2
+    },
+    {
+      "text": "Body's nutritional requirements",
+      "original_tokens": [
+        "body's",
+        "nutritional",
+        "requirements"
+      ],
+      "normalized_tokens": [
+        "body'",
+        "nutrit",
+        "requir"
+      ],
+      "original_count": 3,
+      "normalized_count": 3
+    },
+    {
+      "text": "NUTRIENTS",
+      "original_tokens": [
+        "nutrients"
+      ],
+      "normalized_tokens": [
+        "nutrient"
+      ],
+      "original_count": 1,
+      "normalized_count": 1
+    },
+    {
+      "text": "Nutrients",
+      "original_tokens": [
+        "nutrients"
+      ],
+      "normalized_tokens": [
+        "nutrient"
+      ],
+      "original_count": 1,
+      "normalized_count": 1
+    },
+    {
+      "text": "nutrients",
+      "original_tokens": [
+        "nutrients"
+      ],
+      "normalized_tokens": [
+        "nutrient"
+      ],
+      "original_count": 1,
+      "normalized_count": 1
+    },
+    {
+      "text": "Straße",
+      "original_tokens": [
+        "strasse"
+      ],
+      "normalized_tokens": [
+        "strass"
+      ],
+      "original_count": 1,
+      "normalized_count": 1
+    },
+    {
+      "text": "the and a is",
+      "original_tokens": [
+        "the",
+        "and",
+        "a",
+        "is"
+      ],
+      "normalized_tokens": [],
+      "original_count": 4,
+      "normalized_count": 0
+    },
+    {
+      "text": "maintain maintenance maintaining",
+      "original_tokens": [
+        "maintain",
+        "maintenance",
+        "maintaining"
+      ],
+      "normalized_tokens": [
+        "maintain",
+        "mainten",
+        "maintain"
+      ],
+      "original_count": 3,
+      "normalized_count": 3
+    },
+    {
+      "text": "enzyme enzymes enzymatic",
+      "original_tokens": [
+        "enzyme",
+        "enzymes",
+        "enzymatic"
+      ],
+      "normalized_tokens": [
+        "enzym",
+        "enzym",
+        "enzymat"
+      ],
+      "original_count": 3,
+      "normalized_count": 3
+    },
+    {
+      "text": "accelerate accelerates acceleration",
+      "original_tokens": [
+        "accelerate",
+        "accelerates",
+        "acceleration"
+      ],
+      "normalized_tokens": [
+        "acceler",
+        "acceler",
+        "acceler"
+      ],
+      "original_count": 3,
+      "normalized_count": 3
+    }
+  ]
+}
