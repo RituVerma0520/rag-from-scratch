@@ -252,3 +252,6 @@ artifacts/**/*.faiss
 artifacts/indexes/
 artifacts/embeddings/
 
+# Temporary retrieval notebook source exports
+/artifacts/experiments/retrieval/reference_pages_50_54/notebook_ranking_functions.txt
+/artifacts/experiments/retrieval/reference_pages_50_54/original_retrieval_cells.txt
