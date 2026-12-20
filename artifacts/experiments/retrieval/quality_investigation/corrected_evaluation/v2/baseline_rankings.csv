@@ -1,0 +1,11 @@
+query_id,approach,parent_order
+Q001,hybrid,"[10, 2, 4, 8, 3]"
+Q001,parent_cross_encoder,"[10, 4, 8, 2, 3]"
+Q002,hybrid,"[2, 10, 4, 3, 8]"
+Q002,parent_cross_encoder,"[2, 4, 10, 3, 8]"
+Q003,hybrid,"[2, 3, 8, 4, 10]"
+Q003,parent_cross_encoder,"[8, 2, 3, 4, 10]"
+Q004,hybrid,"[8, 5, 9, 7, 1]"
+Q004,parent_cross_encoder,"[5, 8, 9, 1, 7]"
+Q005,hybrid,"[10, 0, 1, 4, 5]"
+Q005,parent_cross_encoder,"[10, 0, 1, 5, 4]"

@@ -1,0 +1,80 @@
+[
+  {
+    "query_id": "Q001",
+    "query": "Which nutrients help maintain strong bones?",
+    "category": "multi_evidence",
+    "relevant_indices": [
+      2,
+      3,
+      8
+    ],
+    "relevance": {
+      "human_nutrition_table_4e4af6cc1827c54d575e3081": 2,
+      "human_nutrition_table_660a38365eb19d9a02e351c9": 2,
+      "human_nutrition_prose_c333ef93b9e701c75e7cbd99": 1,
+      "human_nutrition_prose_d0cf58faf42285dd131d1f4b": 1,
+      "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+    },
+    "split": "development"
+  },
+  {
+    "query_id": "Q002",
+    "query": "What is the function of calcium?",
+    "category": "direct_factual",
+    "relevant_indices": [
+      2
+    ],
+    "relevance": {
+      "human_nutrition_table_4e4af6cc1827c54d575e3081": 2,
+      "human_nutrition_prose_c333ef93b9e701c75e7cbd99": 1
+    },
+    "split": "development"
+  },
+  {
+    "query_id": "Q003",
+    "query": "Bone and teeth health maintenance",
+    "category": "exact_phrase",
+    "relevant_indices": [
+      2,
+      3,
+      8
+    ],
+    "relevance": {
+      "human_nutrition_table_4e4af6cc1827c54d575e3081": 2,
+      "human_nutrition_table_660a38365eb19d9a02e351c9": 2,
+      "human_nutrition_prose_c333ef93b9e701c75e7cbd99": 1,
+      "human_nutrition_prose_d0cf58faf42285dd131d1f4b": 1,
+      "human_nutrition_table_d28939616cc0421bdcc5fefc": 2
+    },
+    "split": "development"
+  },
+  {
+    "query_id": "Q004",
+    "query": "What is the role of vitamin D?",
+    "category": "direct_factual",
+    "relevant_indices": [
+      8,
+      9
+    ],
+    "relevance": {
+      "human_nutrition_prose_d0cf58faf42285dd131d1f4b": 1,
+      "human_nutrition_table_d28939616cc0421bdcc5fefc": 2,
+      "human_nutrition_prose_68f50f89e6aeec0e6a4791ab": 2
+    },
+    "split": "development"
+  },
+  {
+    "query_id": "Q005",
+    "query": "Which nutrient helps regulate body temperature?",
+    "category": "semantic",
+    "relevant_indices": [
+      0,
+      10
+    ],
+    "relevance": {
+      "human_nutrition_prose_d1e7dd5ced6f4431d91875eb": 2,
+      "human_nutrition_table_63e1a8074d917ea06858c515": 2
+    },
+    "split": "development"
+  }
+]

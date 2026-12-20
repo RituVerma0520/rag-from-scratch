@@ -1,0 +1,99 @@
+{
+    "experiment": "semantic_robustness",
+    "stage": "B",
+    "version": "v1",
+    "source_query_id": "Q001",
+    "hard_negative_unit_position": 35,
+    "query_count": 6,
+    "document_variant_count": 9,
+    "pair_count": 54,
+    "baseline_pairs": 6,
+    "modified_pairs": 48,
+    "synthetic_control_pairs": 6,
+    "reconstructed_input_fingerprint": "a021a461267d894c2087be8c027afd093588ae6b4a4ba30a2e120c991b5dffa7",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "device": "mps",
+    "model_dtype": "torch.float32",
+    "batch_size": 8,
+    "model_limit": 512,
+    "maximum_observed_tokens": 44,
+    "truncated_pairs": 0,
+    "elapsed_seconds": 0.477095707989065,
+    "maximum_reproduction_difference": 0.0,
+    "reproduction_tolerance": 0.0001,
+    "adjective_interaction": 4.1107239574193954,
+    "production_configuration_selected": false,
+    "source_modified": false,
+    "artifacts": {
+        "document_variants.csv": {
+            "rows": 9,
+            "bytes": 2928,
+            "sha256": "8e978b3686be1b1bcf26f14df6b04245c61ec3191f2b04484fb34593d7589df0"
+        },
+        "selected_queries.csv": {
+            "rows": 6,
+            "bytes": 283,
+            "sha256": "ba5ecde0beb4f4b6aa9869366650f32d3e799890d49395d426a937cd47b55f8d"
+        },
+        "pair_inventory.csv": {
+            "rows": 54,
+            "bytes": 20128,
+            "sha256": "55b623a04e9c3c68cf73f543b48a02ea2d2fbb518b992d63bff56040e3f8af63"
+        },
+        "token_summary.csv": {
+            "rows": 6,
+            "bytes": 316,
+            "sha256": "ce9928e5b59ebf85bd8252bbff9654fdaff85aeaf5f32f257a59b4cd84333802"
+        },
+        "inference_summary.csv": {
+            "rows": 6,
+            "bytes": 569,
+            "sha256": "0a35754e334b1a9abb41196174311fd24f9ec0a2fbe3637614670b8a0f0b12b6"
+        },
+        "document_scores.csv": {
+            "rows": 54,
+            "bytes": 22268,
+            "sha256": "005506f9f771684d0b08359667ddd2384edd91c6811fcf2d3a0d66f00a63d280"
+        },
+        "baseline_reproduction.csv": {
+            "rows": 6,
+            "bytes": 2792,
+            "sha256": "27e3d0ffc31ebe9c55f4d4dbeadcd3268be614fc2d1db26c984bcecf8a457286"
+        },
+        "counterfactual_rankings.csv": {
+            "rows": 54,
+            "bytes": 9028,
+            "sha256": "1669296681e04f13f12fb2c84d54f27bc0e4f31a0d6d09a3e9b4ecc4316233d0"
+        },
+        "logit_matrix.csv": {
+            "rows": 9,
+            "bytes": 1114,
+            "sha256": "30819a97a34c56d64bb78d91a8597f048652698f5a349fcb9c0addd8af11df9d"
+        },
+        "rank_matrix.csv": {
+            "rows": 9,
+            "bytes": 196,
+            "sha256": "1a3dea5c8662ac80d081cbf0ea85d27d4e417efd701d2878f18c052e1aa471fd"
+        },
+        "logit_delta_matrix.csv": {
+            "rows": 9,
+            "bytes": 1026,
+            "sha256": "207e40597fc48abe60ef77f6f643acec370a6ed686ebc206988b87acac4206a4"
+        },
+        "adjective_interaction.csv": {
+            "rows": 4,
+            "bytes": 176,
+            "sha256": "7094e32e1e3dab90f13679add392d2292a874db9019a9dbec946bf2c80ddbd41"
+        },
+        "target_discrimination.csv": {
+            "rows": 9,
+            "bytes": 954,
+            "sha256": "fb6466488cbe4478f0401c50b20443eba6266d81b11c8b633081d7e072e15b71"
+        },
+        "diagnostic_summary.csv": {
+            "rows": 9,
+            "bytes": 969,
+            "sha256": "d03f42dd7dba147e65bb68ebc62bfd51926f6817d96e70f73f65f32b6175221e"
+        }
+    }
+}

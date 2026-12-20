@@ -1,0 +1,6 @@
+query_id,hybrid_order,direct_required,direct_available,missing_direct_parents,candidate_recall,hybrid_recall_at_3,oracle_recall_at_3,oracle_complete_at_3,oracle_binary_ndcg_at_5,oracle_graded_ndcg_at_5
+Q001,"[10, 2, 4, 8, 3]",3,3,[],1,0.33333333333333331,1,1,1,0.94634733535375604
+Q002,"[2, 10, 4, 3, 8]",1,1,[],1,1,1,1,1,1
+Q003,"[2, 3, 8, 4, 10]",3,3,[],1,1,1,1,1,0.94634733535375604
+Q004,"[8, 5, 9, 7, 1]",2,2,[],1,1,1,1,1,1
+Q005,"[10, 0, 1, 4, 5]",2,2,[],1,1,1,1,1,1

@@ -1,0 +1,527 @@
+query_id,query,parent_id,parent_index,parent_type,hybrid_rank,parent_relevance,original_parent_logit,unit_position,unit_id,unit_type,entity,representation,document,document_characters,pair_id,pair_tokens,child_logit,child_sigmoid,child_rank,reviewed_grade
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,35,row_4f7d4de6772287d3fb8fa80d,table_row,Protein,body_only,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",184,1,44,-0.14609457552433014,0.46354118001129252,1,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,10,row_3d22882f6608065d69133789,table_row,Phosphorus,body_only,"Minerals: Phosphorus
+Major Functions: Bone and teeth health maintenance, acid-base balance",90,31,26,-2.5223143100738525,0.074308594200723235,2,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,32,row_cf6efc560dad72bf6d545a5c,table_row,D,body_only,"Vitamins: D
+Major Functions: Bone and teeth health maintenance, immune system function",86,45,26,-2.8898701667785645,0.052656594643692843,3,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,9,row_33b1e516b1f778a35053949e,table_row,Calcium,body_only,"Minerals: Calcium
+Major Functions: Bone and teeth health maintenance, nerve transmission, muscle contraction, blood clotting",124,28,32,-2.8937480449676514,0.052463486277861231,4,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,body_only,"Vitamins: K
+Major Functions: Bone and teeth health maintenance, blood clotting",78,51,27,-2.9249529838562012,0.050933742941690383,5,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,19,row_3e9da0b97e5a32a7320e7d65,table_row,Fluoride,body_only,"Minerals: Fluoride
+Major Functions: Bone and teeth health maintenance, tooth decay prevention",93,72,27,-4.8195986747741699,0.008005421242864668,6,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_prose_c333ef93b9e701c75e7cbd99,4,prose,3,0,-5.0622859001159668,2,human_nutrition_prose_c333ef93b9e701c75e7cbd99,prose,,body_only,"Minerals are solid inorganic substances that form crystals and are classified depending on how much of them we need. Trace minerals, such as molybdenum, selenium, zinc, iron, and iodine, are only required in a few milligrams or less. Macrominerals, such as calcium, magnesium, potassium, sodium, and phosphorus, are required in hundreds of milligrams. Many minerals are critical for enzyme function, others are used to maintain fluid balance, build bone tissue, synthesize hormones, transmit nerve impulses, contract and relax muscles, and protect against harmful free radicals in the body that can cause health problems such as cancer.",636,40,147,-5.0622859001159668,0.0062912404752665666,7,1
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,37,row_31ff7904cab9f4411adb0c9f,table_row,Fat,body_only,"Nutrient: Fat
+Function: Provides stored energy for the body, functions as structural components of cells and also as signaling molecules for proper cellular communication. It provides insulation to vital organs and works to maintain body temperature.",250,7,51,-5.1370019912719727,0.0058409602072676302,8,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,38,row_ea97611e13bc45a750ac6c3c,table_row,Vitamins,body_only,"Nutrient: Vitamins
+Function: Regulate body processes and promote normal body-system functions.",94,10,27,-6.5675816535949707,0.0014032197537751756,9,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,36,row_abf2b714f5201d85bc798158,table_row,Carbohydrates,body_only,"Nutrient: Carbohydrates
+Function: Provide a ready source of energy for the body and provide structural constituents for the formation of cells.",143,4,38,-6.7821826934814453,0.0011325134223849822,10,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,39,row_f12b6a3ae3870eb897365fdc,table_row,Minerals,body_only,"Nutrient: Minerals
+Function: Regulate body processes, are necessary for proper cellular function, and comprise body tissue.",123,13,31,-7.1875705718994141,0.0007553523644669856,11,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,40,row_d88d2f87c75fa5f1ea7ee488,table_row,Water,body_only,"Nutrient: Water
+Function: Transports essential nutrients to all body parts, transports waste products for disposal, and aids with body temperature maintenance.",159,16,36,-7.2801799774169922,0.00068858705815988137,12,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,6,row_e50e2b56e78db890bb295495,table_row,Sodium,body_only,"Minerals: Sodium
+Major Functions: Fluid balance, nerve transmission, muscle contraction",87,19,24,-7.8131294250488281,0.00040422709004176452,13,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,14,row_f53644544da4977a831d469f,table_row,Zinc,body_only,"Minerals: Zinc
+Major Functions: Protein and DNA production, wound healing, growth, immune system function",105,57,29,-8.4421863555908203,0.00021553183983908487,14,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,33,row_e789ac8bf624507ecf96e878,table_row,E,body_only,"Vitamins: E
+Major Functions: Antioxidant, cell membrane protection",66,48,25,-8.4901943206787109,0.00020543111790367056,15,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,11,row_806d662ef605507396d4324a,table_row,Magnesium,body_only,"Minerals: Magnesium
+Major Functions: Protein production, nerve transmission, muscle contraction",95,34,24,-8.5037069320678711,0.00020267443657336699,16,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,16,row_1e57d058a173fba44ff1fbb6,table_row,Selenium,body_only,"Minerals: Selenium
+Major Functions: Antioxidant",47,63,22,-8.9158220291137695,0.0001342299387109456,17,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,8,row_566a0b45bf2d837122861c5f,table_row,Potassium,body_only,"Minerals: Potassium
+Major Functions: Fluid balance, nerve transmission, muscle contraction",90,25,24,-9.0735225677490234,0.0001146487761822703,18,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,13,row_fe62120f3d248ad76c4c31a7,table_row,Iron,body_only,"Minerals: Iron
+Major Functions: Carries oxygen, assists in energy production",76,54,23,-9.4827051162719727,7.6151843431661653e-05,19,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,31,row_f5adc9cff1476f356f254298,table_row,A,body_only,"Vitamins: A
+Major Functions: Vision, reproduction, immune system function",73,42,24,-9.6276626586914062,6.5876516046601763e-05,20,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,20,row_07b8d589068bc81ceee7cc3f,table_row,Chromium,body_only,"Minerals: Chromium
+Major Functions: Assists insulin in glucose metabolism",73,75,23,-9.7634334564208984,5.7513493302049054e-05,21,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,21,row_87dd76eb4b3c144447b2228d,table_row,Molybdenum,body_only,"Minerals: Molybdenum
+Major Functions: Coenzyme",46,78,23,-10.038496971130371,4.3683475798136332e-05,22,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,18,row_940bf8e39f04b85313a164d1,table_row,Manganese,body_only,"Minerals: Manganese
+Major Functions: Coenzyme",45,69,20,-10.123626708984375,4.0118746924907739e-05,23,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,12,row_c77de04d543be80826954b34,table_row,Sulfur,body_only,"Minerals: Sulfur
+Major Functions: Protein production",52,37,18,-10.242192268371582,3.5633373464380416e-05,24,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,15,row_ebcaea5b67bf603c60c9a224,table_row,Iodine,body_only,"Minerals: Iodine
+Major Functions: Thyroid hormone production, growth, metabolism",80,60,24,-10.256647109985352,3.5122021445043936e-05,25,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,7,row_5fee8ffc6378fbf5cf996ab2,table_row,Chloride,body_only,"Minerals: Chloride
+Major Functions: Fluid balance, stomach acid production",74,22,22,-10.266305923461914,3.4784429186053807e-05,26,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,17,row_fea3736c06c5d261e0acdb5d,table_row,Copper,body_only,"Minerals: Copper
+Major Functions: Coenzyme, iron metabolism",59,66,22,-10.548212051391602,2.6239666819340024e-05,27,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,35,row_4f7d4de6772287d3fb8fa80d,table_row,Protein,body_without_labels,"Protein Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",164,2,40,-3.0374336242675781,0.045763110902915065,1,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,9,row_33b1e516b1f778a35053949e,table_row,Calcium,body_without_labels,"Calcium Bone and teeth health maintenance, nerve transmission, muscle contraction, blood clotting",97,29,27,-4.3124275207519531,0.013223767493359059,2,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,10,row_3d22882f6608065d69133789,table_row,Phosphorus,body_without_labels,"Phosphorus Bone and teeth health maintenance, acid-base balance",63,32,21,-4.9442052841186523,0.0070741739484529824,3,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_prose_c333ef93b9e701c75e7cbd99,4,prose,3,0,-5.0622859001159668,2,human_nutrition_prose_c333ef93b9e701c75e7cbd99,prose,,body_without_labels,"Minerals are solid inorganic substances that form crystals and are classified depending on how much of them we need. Trace minerals, such as molybdenum, selenium, zinc, iron, and iodine, are only required in a few milligrams or less. Macrominerals, such as calcium, magnesium, potassium, sodium, and phosphorus, are required in hundreds of milligrams. Many minerals are critical for enzyme function, others are used to maintain fluid balance, build bone tissue, synthesize hormones, transmit nerve impulses, contract and relax muscles, and protect against harmful free radicals in the body that can cause health problems such as cancer.",636,40,147,-5.0622859001159668,0.0062912404752665666,4,1
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,38,row_ea97611e13bc45a750ac6c3c,table_row,Vitamins,body_without_labels,Vitamins Regulate body processes and promote normal body-system functions.,74,11,23,-7.198401927947998,0.00074722110323565381,5,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,14,row_f53644544da4977a831d469f,table_row,Zinc,body_without_labels,"Zinc Protein and DNA production, wound healing, growth, immune system function",78,58,24,-7.6981296539306641,0.00045346919136254356,6,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,19,row_3e9da0b97e5a32a7320e7d65,table_row,Fluoride,body_without_labels,"Fluoride Bone and teeth health maintenance, tooth decay prevention",66,73,22,-8.0158748626708984,0.00033007026978621937,7,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,11,row_806d662ef605507396d4324a,table_row,Magnesium,body_without_labels,"Magnesium Protein production, nerve transmission, muscle contraction",68,35,19,-8.5085544586181641,0.00020169454197117899,8,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,13,row_fe62120f3d248ad76c4c31a7,table_row,Iron,body_without_labels,"Iron Carries oxygen, assists in energy production",49,55,18,-8.5656042098999023,0.00019051212061036636,9,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,36,row_abf2b714f5201d85bc798158,table_row,Carbohydrates,body_without_labels,Carbohydrates Provide a ready source of energy for the body and provide structural constituents for the formation of cells.,123,5,34,-8.9078407287597656,0.00013530540932958705,10,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,16,row_1e57d058a173fba44ff1fbb6,table_row,Selenium,body_without_labels,Selenium Antioxidant,20,64,17,-8.9387941360473633,0.0001311819422003946,11,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,37,row_31ff7904cab9f4411adb0c9f,table_row,Fat,body_without_labels,"Fat Provides stored energy for the body, functions as structural components of cells and also as signaling molecules for proper cellular communication. It provides insulation to vital organs and works to maintain body temperature.",230,8,47,-8.9708747863769531,0.0001270408543676763,12,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,32,row_cf6efc560dad72bf6d545a5c,table_row,D,body_without_labels,"D Bone and teeth health maintenance, immune system function",59,46,20,-9.0024948120117188,0.0001230871512507154,13,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,21,row_87dd76eb4b3c144447b2228d,table_row,Molybdenum,body_without_labels,Molybdenum Coenzyme,19,79,18,-9.0755224227905273,0.00011441975056883175,14,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,40,row_d88d2f87c75fa5f1ea7ee488,table_row,Water,body_without_labels,"Water Transports essential nutrients to all body parts, transports waste products for disposal, and aids with body temperature maintenance.",139,17,32,-9.0844230651855469,0.00011340597509897215,15,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,18,row_940bf8e39f04b85313a164d1,table_row,Manganese,body_without_labels,Manganese Coenzyme,18,70,15,-9.2337474822998047,9.7676929395600374e-05,16,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,6,row_e50e2b56e78db890bb295495,table_row,Sodium,body_without_labels,"Sodium Fluid balance, nerve transmission, muscle contraction",60,20,19,-9.2353572845458984,9.7519830672203846e-05,17,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,body_without_labels,"K Bone and teeth health maintenance, blood clotting",51,52,21,-9.5369701385498047,7.2129873081917988e-05,18,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,39,row_f12b6a3ae3870eb897365fdc,table_row,Minerals,body_without_labels,"Minerals Regulate body processes, are necessary for proper cellular function, and comprise body tissue.",103,14,27,-9.7093410491943359,6.0710022326855805e-05,19,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,17,row_fea3736c06c5d261e0acdb5d,table_row,Copper,body_without_labels,"Copper Coenzyme, iron metabolism",32,67,17,-9.7684879302978516,5.7223542878209709e-05,20,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,20,row_07b8d589068bc81ceee7cc3f,table_row,Chromium,body_without_labels,Chromium Assists insulin in glucose metabolism,46,76,18,-9.8882551193237305,5.0764874698127545e-05,21,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,12,row_c77de04d543be80826954b34,table_row,Sulfur,body_without_labels,Sulfur Protein production,25,38,13,-9.9006528854370117,5.0139420340815034e-05,22,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,8,row_566a0b45bf2d837122861c5f,table_row,Potassium,body_without_labels,"Potassium Fluid balance, nerve transmission, muscle contraction",63,26,19,-10.378926277160645,3.1079648026375275e-05,23,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,33,row_e789ac8bf624507ecf96e878,table_row,E,body_without_labels,"E Antioxidant, cell membrane protection",39,49,19,-10.535385131835938,2.6578399775090838e-05,24,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,15,row_ebcaea5b67bf603c60c9a224,table_row,Iodine,body_without_labels,"Iodine Thyroid hormone production, growth, metabolism",53,61,19,-10.575405120849609,2.5535761999440653e-05,25,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,7,row_5fee8ffc6378fbf5cf996ab2,table_row,Chloride,body_without_labels,"Chloride Fluid balance, stomach acid production",47,23,17,-10.707737922668457,2.2370659676058812e-05,26,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,31,row_f5adc9cff1476f356f254298,table_row,A,body_without_labels,"A Vision, reproduction, immune system function",46,43,18,-11.249782562255859,1.3009956977853664e-05,27,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,35,row_4f7d4de6772287d3fb8fa80d,table_row,Protein,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",254,0,58,-1.0766773223876953,0.25413531738425621,1,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: K
+Major Functions: Bone and teeth health maintenance, blood clotting",189,50,51,-5.5694527626037598,0.0037980857869958466,2,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,32,row_cf6efc560dad72bf6d545a5c,table_row,D,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: D
+Major Functions: Bone and teeth health maintenance, immune system function",197,44,50,-5.8275890350341797,0.0029365205771685245,3,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_prose_c333ef93b9e701c75e7cbd99,4,prose,3,0,-5.0622859001159668,2,human_nutrition_prose_c333ef93b9e701c75e7cbd99,prose,,enriched,"Section: Minerals
+
+Minerals are solid inorganic substances that form crystals and are classified depending on how much of them we need. Trace minerals, such as molybdenum, selenium, zinc, iron, and iodine, are only required in a few milligrams or less. Macrominerals, such as calcium, magnesium, potassium, sodium, and phosphorus, are required in hundreds of milligrams. Many minerals are critical for enzyme function, others are used to maintain fluid balance, build bone tissue, synthesize hormones, transmit nerve impulses, contract and relax muscles, and protect against harmful free radicals in the body that can cause health problems such as cancer.",655,39,150,-5.9091811180114746,0.0027070606887370958,4,1
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,37,row_31ff7904cab9f4411adb0c9f,table_row,Fat,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Fat
+Function: Provides stored energy for the body, functions as structural components of cells and also as signaling molecules for proper cellular communication. It provides insulation to vital organs and works to maintain body temperature.",320,6,65,-6.5620417594909668,0.0014110040159952344,5,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,10,row_3d22882f6608065d69133789,table_row,Phosphorus,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Phosphorus
+Major Functions: Bone and teeth health maintenance, acid-base balance",195,30,46,-6.837867259979248,0.0010712393031753818,6,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,9,row_33b1e516b1f778a35053949e,table_row,Calcium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Calcium
+Major Functions: Bone and teeth health maintenance, nerve transmission, muscle contraction, blood clotting",229,27,52,-6.9826340675354004,0.00092699582768342235,7,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,40,row_d88d2f87c75fa5f1ea7ee488,table_row,Water,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Water
+Function: Transports essential nutrients to all body parts, transports waste products for disposal, and aids with body temperature maintenance.",229,15,50,-8.0827579498291016,0.00030872281567058185,8,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,19,row_3e9da0b97e5a32a7320e7d65,table_row,Fluoride,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Fluoride
+Major Functions: Bone and teeth health maintenance, tooth decay prevention",198,71,47,-8.1033143997192383,0.00030244325383516378,9,2
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,36,row_abf2b714f5201d85bc798158,table_row,Carbohydrates,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Carbohydrates
+Function: Provide a ready source of energy for the body and provide structural constituents for the formation of cells.",213,3,52,-8.9196319580078125,0.00013371957341915588,10,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,39,row_f12b6a3ae3870eb897365fdc,table_row,Minerals,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Minerals
+Function: Regulate body processes, are necessary for proper cellular function, and comprise body tissue.",193,12,45,-9.076141357421875,0.00011434896222963605,11,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_63e1a8074d917ea06858c515,10,table,1,0,-1.2713248729705811,38,row_ea97611e13bc45a750ac6c3c,table_row,Vitamins,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Vitamins
+Function: Regulate body processes and promote normal body-system functions.",164,9,41,-9.2609062194824219,9.5060095315015512e-05,12,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,33,row_e789ac8bf624507ecf96e878,table_row,E,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: E
+Major Functions: Antioxidant, cell membrane protection",177,47,49,-9.8828010559082031,5.104249179406877e-05,13,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,14,row_f53644544da4977a831d469f,table_row,Zinc,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Zinc
+Major Functions: Protein and DNA production, wound healing, growth, immune system function",210,56,49,-10.395730972290039,3.056174377783478e-05,14,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,11,row_806d662ef605507396d4324a,table_row,Magnesium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Magnesium
+Major Functions: Protein production, nerve transmission, muscle contraction",200,33,44,-10.559650421142578,2.5941245574057591e-05,15,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,4,2,-7.086639404296875,31,row_f5adc9cff1476f356f254298,table_row,A,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: A
+Major Functions: Vision, reproduction, immune system function",184,41,48,-10.585123062133789,2.5288815090446908e-05,16,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,6,row_e50e2b56e78db890bb295495,table_row,Sodium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Sodium
+Major Functions: Fluid balance, nerve transmission, muscle contraction",192,18,44,-10.607784271240234,2.4722198487661154e-05,17,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,8,row_566a0b45bf2d837122861c5f,table_row,Potassium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Potassium
+Major Functions: Fluid balance, nerve transmission, muscle contraction",195,24,44,-10.806009292602539,2.0276873258938065e-05,18,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,20,row_07b8d589068bc81ceee7cc3f,table_row,Chromium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Chromium
+Major Functions: Assists insulin in glucose metabolism",178,74,43,-10.841226577758789,1.9575218515349385e-05,19,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,16,row_1e57d058a173fba44ff1fbb6,table_row,Selenium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Selenium
+Major Functions: Antioxidant",152,62,42,-10.957160949707031,1.7432428449563095e-05,20,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,13,row_fe62120f3d248ad76c4c31a7,table_row,Iron,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Iron
+Major Functions: Carries oxygen, assists in energy production",181,53,43,-11.086523056030273,1.5317135739833029e-05,21,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,15,row_ebcaea5b67bf603c60c9a224,table_row,Iodine,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Iodine
+Major Functions: Thyroid hormone production, growth, metabolism",185,59,44,-11.109901428222656,1.4963204683624207e-05,22,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,7,row_5fee8ffc6378fbf5cf996ab2,table_row,Chloride,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Chloride
+Major Functions: Fluid balance, stomach acid production",179,21,42,-11.136922836303711,1.4564297501048226e-05,23,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,17,row_fea3736c06c5d261e0acdb5d,table_row,Copper,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Copper
+Major Functions: Coenzyme, iron metabolism",164,65,42,-11.168756484985352,1.4107971114386074e-05,24,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,2,2,-8.8605136871337891,12,row_c77de04d543be80826954b34,table_row,Sulfur,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Sulfur
+Major Functions: Protein production",157,36,38,-11.195880889892578,1.3730449222033309e-05,25,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,21,row_87dd76eb4b3c144447b2228d,table_row,Molybdenum,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Molybdenum
+Major Functions: Coenzyme",151,77,43,-11.240537643432617,1.3130789075545733e-05,26,0
+Q001,Which nutrients help maintain strong bones?,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,5,0,-9.5254650115966797,18,row_940bf8e39f04b85313a164d1,table_row,Manganese,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Manganese
+Major Functions: Coenzyme",150,68,40,-11.253463745117188,1.2962153608438502e-05,27,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,19,row_3e9da0b97e5a32a7320e7d65,table_row,Fluoride,body_only,"Minerals: Fluoride
+Major Functions: Bone and teeth health maintenance, tooth decay prevention",93,200,25,5.7956805229187012,0.99696855710531618,1,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,9,row_33b1e516b1f778a35053949e,table_row,Calcium,body_only,"Minerals: Calcium
+Major Functions: Bone and teeth health maintenance, nerve transmission, muscle contraction, blood clotting",124,170,30,5.6818275451660156,0.99660424473600917,2,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,body_only,"Vitamins: K
+Major Functions: Bone and teeth health maintenance, blood clotting",78,218,25,5.5905308723449707,0.99628083823244595,3,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,32,row_cf6efc560dad72bf6d545a5c,table_row,D,body_only,"Vitamins: D
+Major Functions: Bone and teeth health maintenance, immune system function",86,212,24,5.2052421569824219,0.99454222933485836,4,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,10,row_3d22882f6608065d69133789,table_row,Phosphorus,body_only,"Minerals: Phosphorus
+Major Functions: Bone and teeth health maintenance, acid-base balance",90,173,24,5.091465950012207,0.99388857996517876,5,2
+Q003,Bone and teeth health maintenance,human_nutrition_prose_c333ef93b9e701c75e7cbd99,4,prose,4,0,-10.055376052856445,2,human_nutrition_prose_c333ef93b9e701c75e7cbd99,prose,,body_only,"Minerals are solid inorganic substances that form crystals and are classified depending on how much of them we need. Trace minerals, such as molybdenum, selenium, zinc, iron, and iodine, are only required in a few milligrams or less. Macrominerals, such as calcium, magnesium, potassium, sodium, and phosphorus, are required in hundreds of milligrams. Many minerals are critical for enzyme function, others are used to maintain fluid balance, build bone tissue, synthesize hormones, transmit nerve impulses, contract and relax muscles, and protect against harmful free radicals in the body that can cause health problems such as cancer.",636,221,145,-10.055376052856445,4.2952358165632764e-05,6,1
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,40,row_d88d2f87c75fa5f1ea7ee488,table_row,Water,body_only,"Nutrient: Water
+Function: Transports essential nutrients to all body parts, transports waste products for disposal, and aids with body temperature maintenance.",159,238,34,-11.052046775817871,1.5854413686864252e-05,7,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,35,row_4f7d4de6772287d3fb8fa80d,table_row,Protein,body_only,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",184,223,42,-11.175873756408691,1.4007918733596787e-05,8,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,14,row_f53644544da4977a831d469f,table_row,Zinc,body_only,"Minerals: Zinc
+Major Functions: Protein and DNA production, wound healing, growth, immune system function",105,185,27,-11.181890487670898,1.39238910640096e-05,9,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,37,row_31ff7904cab9f4411adb0c9f,table_row,Fat,body_only,"Nutrient: Fat
+Function: Provides stored energy for the body, functions as structural components of cells and also as signaling molecules for proper cellular communication. It provides insulation to vital organs and works to maintain body temperature.",250,229,49,-11.209443092346191,1.3545493649688709e-05,10,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,33,row_e789ac8bf624507ecf96e878,table_row,E,body_only,"Vitamins: E
+Major Functions: Antioxidant, cell membrane protection",66,215,23,-11.283573150634766,1.2577692766434513e-05,11,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,13,row_fe62120f3d248ad76c4c31a7,table_row,Iron,body_only,"Minerals: Iron
+Major Functions: Carries oxygen, assists in energy production",76,182,21,-11.287063598632812,1.2533868062575787e-05,12,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,20,row_07b8d589068bc81ceee7cc3f,table_row,Chromium,body_only,"Minerals: Chromium
+Major Functions: Assists insulin in glucose metabolism",73,203,21,-11.289300918579102,1.2505857486242615e-05,13,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,16,row_1e57d058a173fba44ff1fbb6,table_row,Selenium,body_only,"Minerals: Selenium
+Major Functions: Antioxidant",47,191,20,-11.296542167663574,1.241562766408469e-05,14,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,36,row_abf2b714f5201d85bc798158,table_row,Carbohydrates,body_only,"Nutrient: Carbohydrates
+Function: Provide a ready source of energy for the body and provide structural constituents for the formation of cells.",143,226,36,-11.303228378295898,1.2332892088157493e-05,15,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,12,row_c77de04d543be80826954b34,table_row,Sulfur,body_only,"Minerals: Sulfur
+Major Functions: Protein production",52,179,16,-11.307453155517578,1.2280898913590722e-05,16,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,39,row_f12b6a3ae3870eb897365fdc,table_row,Minerals,body_only,"Nutrient: Minerals
+Function: Regulate body processes, are necessary for proper cellular function, and comprise body tissue.",123,235,29,-11.313880920410156,1.2202214299942549e-05,17,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,11,row_806d662ef605507396d4324a,table_row,Magnesium,body_only,"Minerals: Magnesium
+Major Functions: Protein production, nerve transmission, muscle contraction",95,176,22,-11.315402984619141,1.2183656099536949e-05,18,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,15,row_ebcaea5b67bf603c60c9a224,table_row,Iodine,body_only,"Minerals: Iodine
+Major Functions: Thyroid hormone production, growth, metabolism",80,188,22,-11.316388130187988,1.2171659480988637e-05,19,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,7,row_5fee8ffc6378fbf5cf996ab2,table_row,Chloride,body_only,"Minerals: Chloride
+Major Functions: Fluid balance, stomach acid production",74,164,20,-11.317056655883789,1.2163525232120622e-05,20,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,17,row_fea3736c06c5d261e0acdb5d,table_row,Copper,body_only,"Minerals: Copper
+Major Functions: Coenzyme, iron metabolism",59,194,20,-11.319768905639648,1.2130579812273359e-05,21,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,6,row_e50e2b56e78db890bb295495,table_row,Sodium,body_only,"Minerals: Sodium
+Major Functions: Fluid balance, nerve transmission, muscle contraction",87,161,22,-11.320871353149414,1.2117214015713066e-05,22,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,38,row_ea97611e13bc45a750ac6c3c,table_row,Vitamins,body_only,"Nutrient: Vitamins
+Function: Regulate body processes and promote normal body-system functions.",94,232,25,-11.322268486022949,1.2100296683158888e-05,23,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,21,row_87dd76eb4b3c144447b2228d,table_row,Molybdenum,body_only,"Minerals: Molybdenum
+Major Functions: Coenzyme",46,206,21,-11.326115608215332,1.2053835352887669e-05,24,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,8,row_566a0b45bf2d837122861c5f,table_row,Potassium,body_only,"Minerals: Potassium
+Major Functions: Fluid balance, nerve transmission, muscle contraction",90,167,22,-11.328632354736328,1.2023537411561556e-05,25,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,18,row_940bf8e39f04b85313a164d1,table_row,Manganese,body_only,"Minerals: Manganese
+Major Functions: Coenzyme",45,197,18,-11.329235076904297,1.2016292829560908e-05,26,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,31,row_f5adc9cff1476f356f254298,table_row,A,body_only,"Vitamins: A
+Major Functions: Vision, reproduction, immune system function",73,209,22,-11.338907241821289,1.1900630899076604e-05,27,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,9,row_33b1e516b1f778a35053949e,table_row,Calcium,body_without_labels,"Calcium Bone and teeth health maintenance, nerve transmission, muscle contraction, blood clotting",97,171,25,7.0870218276977539,0.99916481505081334,1,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,body_without_labels,"K Bone and teeth health maintenance, blood clotting",51,219,19,7.0293874740600586,0.99911530938022497,2,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,19,row_3e9da0b97e5a32a7320e7d65,table_row,Fluoride,body_without_labels,"Fluoride Bone and teeth health maintenance, tooth decay prevention",66,201,20,6.8384227752685547,0.99892935498442303,3,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,32,row_cf6efc560dad72bf6d545a5c,table_row,D,body_without_labels,"D Bone and teeth health maintenance, immune system function",59,213,18,6.7113380432128906,0.99878444478296668,4,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,10,row_3d22882f6608065d69133789,table_row,Phosphorus,body_without_labels,"Phosphorus Bone and teeth health maintenance, acid-base balance",63,174,19,5.8810639381408691,0.99721595914487815,5,2
+Q003,Bone and teeth health maintenance,human_nutrition_prose_c333ef93b9e701c75e7cbd99,4,prose,4,0,-10.055376052856445,2,human_nutrition_prose_c333ef93b9e701c75e7cbd99,prose,,body_without_labels,"Minerals are solid inorganic substances that form crystals and are classified depending on how much of them we need. Trace minerals, such as molybdenum, selenium, zinc, iron, and iodine, are only required in a few milligrams or less. Macrominerals, such as calcium, magnesium, potassium, sodium, and phosphorus, are required in hundreds of milligrams. Many minerals are critical for enzyme function, others are used to maintain fluid balance, build bone tissue, synthesize hormones, transmit nerve impulses, contract and relax muscles, and protect against harmful free radicals in the body that can cause health problems such as cancer.",636,221,145,-10.055376052856445,4.2952358165632764e-05,6,1
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,40,row_d88d2f87c75fa5f1ea7ee488,table_row,Water,body_without_labels,"Water Transports essential nutrients to all body parts, transports waste products for disposal, and aids with body temperature maintenance.",139,239,30,-10.950906753540039,1.7541794004576969e-05,7,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,14,row_f53644544da4977a831d469f,table_row,Zinc,body_without_labels,"Zinc Protein and DNA production, wound healing, growth, immune system function",78,186,22,-11.067327499389648,1.5613992142451407e-05,8,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,35,row_4f7d4de6772287d3fb8fa80d,table_row,Protein,body_without_labels,"Protein Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",164,224,38,-11.118429183959961,1.4836146552517483e-05,9,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,13,row_fe62120f3d248ad76c4c31a7,table_row,Iron,body_without_labels,"Iron Carries oxygen, assists in energy production",49,183,16,-11.160104751586914,1.4230557309183451e-05,10,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,37,row_31ff7904cab9f4411adb0c9f,table_row,Fat,body_without_labels,"Fat Provides stored energy for the body, functions as structural components of cells and also as signaling molecules for proper cellular communication. It provides insulation to vital organs and works to maintain body temperature.",230,230,45,-11.16535472869873,1.4156044034261354e-05,11,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,21,row_87dd76eb4b3c144447b2228d,table_row,Molybdenum,body_without_labels,Molybdenum Coenzyme,19,207,16,-11.197146415710449,1.3713084212585148e-05,12,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,12,row_c77de04d543be80826954b34,table_row,Sulfur,body_without_labels,Sulfur Protein production,25,180,11,-11.217971801757812,1.343046085997236e-05,13,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,20,row_07b8d589068bc81ceee7cc3f,table_row,Chromium,body_without_labels,Chromium Assists insulin in glucose metabolism,46,204,16,-11.241077423095703,1.3123703348197588e-05,14,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,16,row_1e57d058a173fba44ff1fbb6,table_row,Selenium,body_without_labels,Selenium Antioxidant,20,192,15,-11.250150680541992,1.3005168718449703e-05,15,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,33,row_e789ac8bf624507ecf96e878,table_row,E,body_without_labels,"E Antioxidant, cell membrane protection",39,216,17,-11.252617835998535,1.2973122908987083e-05,16,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,18,row_940bf8e39f04b85313a164d1,table_row,Manganese,body_without_labels,Manganese Coenzyme,18,198,13,-11.257187843322754,1.2913971671650636e-05,17,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,11,row_806d662ef605507396d4324a,table_row,Magnesium,body_without_labels,"Magnesium Protein production, nerve transmission, muscle contraction",68,177,17,-11.259836196899414,1.2879816596405536e-05,18,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,6,row_e50e2b56e78db890bb295495,table_row,Sodium,body_without_labels,"Sodium Fluid balance, nerve transmission, muscle contraction",60,162,17,-11.284493446350098,1.2566123039729678e-05,19,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,17,row_fea3736c06c5d261e0acdb5d,table_row,Copper,body_without_labels,"Copper Coenzyme, iron metabolism",32,195,15,-11.285319328308105,1.2555749320057913e-05,20,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,7,row_5fee8ffc6378fbf5cf996ab2,table_row,Chloride,body_without_labels,"Chloride Fluid balance, stomach acid production",47,165,15,-11.289520263671875,1.2503114722886197e-05,21,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,8,row_566a0b45bf2d837122861c5f,table_row,Potassium,body_without_labels,"Potassium Fluid balance, nerve transmission, muscle contraction",63,168,17,-11.296144485473633,1.2420566058648119e-05,22,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,36,row_abf2b714f5201d85bc798158,table_row,Carbohydrates,body_without_labels,Carbohydrates Provide a ready source of energy for the body and provide structural constituents for the formation of cells.,123,227,32,-11.296686172485352,1.2413839904756574e-05,23,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,39,row_f12b6a3ae3870eb897365fdc,table_row,Minerals,body_without_labels,"Minerals Regulate body processes, are necessary for proper cellular function, and comprise body tissue.",103,236,25,-11.299081802368164,1.2384136900120037e-05,24,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,15,row_ebcaea5b67bf603c60c9a224,table_row,Iodine,body_without_labels,"Iodine Thyroid hormone production, growth, metabolism",53,189,17,-11.299160003662109,1.2383168494448381e-05,25,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,38,row_ea97611e13bc45a750ac6c3c,table_row,Vitamins,body_without_labels,Vitamins Regulate body processes and promote normal body-system functions.,74,233,21,-11.310073852539062,1.2248756928205778e-05,26,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,31,row_f5adc9cff1476f356f254298,table_row,A,body_without_labels,"A Vision, reproduction, immune system function",46,210,16,-11.340335845947266,1.1883641948841316e-05,27,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,19,row_3e9da0b97e5a32a7320e7d65,table_row,Fluoride,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Fluoride
+Major Functions: Bone and teeth health maintenance, tooth decay prevention",198,199,45,2.9604415893554688,0.95075467334458719,1,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,9,row_33b1e516b1f778a35053949e,table_row,Calcium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Calcium
+Major Functions: Bone and teeth health maintenance, nerve transmission, muscle contraction, blood clotting",229,169,50,2.3517875671386719,0.91307620807200951,2,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,10,row_3d22882f6608065d69133789,table_row,Phosphorus,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Phosphorus
+Major Functions: Bone and teeth health maintenance, acid-base balance",195,172,44,2.112708568572998,0.89213226196937323,3,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: K
+Major Functions: Bone and teeth health maintenance, blood clotting",189,217,49,1.8142023086547852,0.85986899469567846,4,2
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,32,row_cf6efc560dad72bf6d545a5c,table_row,D,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: D
+Major Functions: Bone and teeth health maintenance, immune system function",197,211,48,1.4834843873977661,0.81509830006676764,5,2
+Q003,Bone and teeth health maintenance,human_nutrition_prose_c333ef93b9e701c75e7cbd99,4,prose,4,0,-10.055376052856445,2,human_nutrition_prose_c333ef93b9e701c75e7cbd99,prose,,enriched,"Section: Minerals
+
+Minerals are solid inorganic substances that form crystals and are classified depending on how much of them we need. Trace minerals, such as molybdenum, selenium, zinc, iron, and iodine, are only required in a few milligrams or less. Macrominerals, such as calcium, magnesium, potassium, sodium, and phosphorus, are required in hundreds of milligrams. Many minerals are critical for enzyme function, others are used to maintain fluid balance, build bone tissue, synthesize hormones, transmit nerve impulses, contract and relax muscles, and protect against harmful free radicals in the body that can cause health problems such as cancer.",655,220,148,-10.271245956420898,3.4613022632780316e-05,6,1
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,40,row_d88d2f87c75fa5f1ea7ee488,table_row,Water,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Water
+Function: Transports essential nutrients to all body parts, transports waste products for disposal, and aids with body temperature maintenance.",229,237,48,-11.231189727783203,1.3254108448896399e-05,7,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,37,row_31ff7904cab9f4411adb0c9f,table_row,Fat,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Fat
+Function: Provides stored energy for the body, functions as structural components of cells and also as signaling molecules for proper cellular communication. It provides insulation to vital organs and works to maintain body temperature.",320,228,63,-11.309820175170898,1.2251864516702987e-05,8,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,35,row_4f7d4de6772287d3fb8fa80d,table_row,Protein,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",254,222,56,-11.315213203430176,1.2185968519520676e-05,9,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,14,row_f53644544da4977a831d469f,table_row,Zinc,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Zinc
+Major Functions: Protein and DNA production, wound healing, growth, immune system function",210,184,47,-11.371021270751953,1.1524529486885767e-05,10,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,36,row_abf2b714f5201d85bc798158,table_row,Carbohydrates,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Carbohydrates
+Function: Provide a ready source of energy for the body and provide structural constituents for the formation of cells.",213,225,50,-11.387178421020508,1.1339824217251462e-05,11,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,33,row_e789ac8bf624507ecf96e878,table_row,E,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: E
+Major Functions: Antioxidant, cell membrane protection",177,214,47,-11.390705108642578,1.1299903087507682e-05,12,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,39,row_f12b6a3ae3870eb897365fdc,table_row,Minerals,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Minerals
+Function: Regulate body processes, are necessary for proper cellular function, and comprise body tissue.",193,234,43,-11.400832176208496,1.1186046972873829e-05,13,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,20,row_07b8d589068bc81ceee7cc3f,table_row,Chromium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Chromium
+Major Functions: Assists insulin in glucose metabolism",178,202,41,-11.403592109680176,1.1155217135529635e-05,14,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,15,row_ebcaea5b67bf603c60c9a224,table_row,Iodine,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Iodine
+Major Functions: Thyroid hormone production, growth, metabolism",185,187,42,-11.40425968170166,1.1147772792786774e-05,15,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,3,2,2.0199379920959473,31,row_f5adc9cff1476f356f254298,table_row,A,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: A
+Major Functions: Vision, reproduction, immune system function",184,208,46,-11.407133102416992,1.1115786884071841e-05,16,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,7,row_5fee8ffc6378fbf5cf996ab2,table_row,Chloride,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Chloride
+Major Functions: Fluid balance, stomach acid production",179,163,40,-11.409043312072754,1.1094573903281654e-05,17,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,13,row_fe62120f3d248ad76c4c31a7,table_row,Iron,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Iron
+Major Functions: Carries oxygen, assists in energy production",181,181,41,-11.409458160400391,1.1089972343435055e-05,18,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,8,row_566a0b45bf2d837122861c5f,table_row,Potassium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Potassium
+Major Functions: Fluid balance, nerve transmission, muscle contraction",195,166,42,-11.40959644317627,1.1088438914305547e-05,19,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,11,row_806d662ef605507396d4324a,table_row,Magnesium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Magnesium
+Major Functions: Protein production, nerve transmission, muscle contraction",200,175,42,-11.409967422485352,1.1084326141418589e-05,20,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,6,row_e50e2b56e78db890bb295495,table_row,Sodium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Sodium
+Major Functions: Fluid balance, nerve transmission, muscle contraction",192,160,42,-11.410261154174805,1.1081070837768893e-05,21,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_63e1a8074d917ea06858c515,10,table,5,0,-10.82927417755127,38,row_ea97611e13bc45a750ac6c3c,table_row,Vitamins,enriched,"Table: Table 1.3 Functions of Nutrients
+Columns: Nutrient | Function
+
+Nutrient: Vitamins
+Function: Regulate body processes and promote normal body-system functions.",164,231,39,-11.410293579101562,1.1080711544664971e-05,22,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,17,row_fea3736c06c5d261e0acdb5d,table_row,Copper,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Copper
+Major Functions: Coenzyme, iron metabolism",164,193,40,-11.411855697631836,1.1063415863802239e-05,23,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,18,row_940bf8e39f04b85313a164d1,table_row,Manganese,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Manganese
+Major Functions: Coenzyme",150,196,38,-11.413931846618652,1.1040470644846213e-05,24,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_4e4af6cc1827c54d575e3081,2,table,1,2,1.3888852596282959,12,row_c77de04d543be80826954b34,table_row,Sulfur,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Macro
+
+Minerals: Sulfur
+Major Functions: Protein production",157,178,36,-11.414145469665527,1.1038112423795654e-05,25,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,16,row_1e57d058a173fba44ff1fbb6,table_row,Selenium,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Selenium
+Major Functions: Antioxidant",152,190,40,-11.417825698852539,1.0997564745176032e-05,26,0
+Q003,Bone and teeth health maintenance,human_nutrition_table_660a38365eb19d9a02e351c9,3,table,2,0,-0.93451696634292603,21,row_87dd76eb4b3c144447b2228d,table_row,Molybdenum,enriched,"Table: Table 1.1 Minerals and Their Major Functions
+Columns: Minerals | Major Functions
+Category: Trace
+
+Minerals: Molybdenum
+Major Functions: Coenzyme",151,205,41,-11.421424865722656,1.0958054253313944e-05,27,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,32,row_cf6efc560dad72bf6d545a5c,table_row,D,body_only,"Vitamins: D
+Major Functions: Bone and teeth health maintenance, immune system function",86,244,27,2.5823769569396973,0.92971874248861897,1,2
+Q004,What is the role of vitamin D?,human_nutrition_prose_d0cf58faf42285dd131d1f4b,5,prose,2,0,0.55159884691238403,3,human_nutrition_prose_d0cf58faf42285dd131d1f4b,prose,,body_only,"The thirteen vitamins are categorized as either water-soluble or fat-soluble. The water-soluble vitamins are vitamin C and all the B vitamins, which include thiamine, riboflavin, niacin, pantothenic acid, pyridoxine, biotin, folate and cobalamin. The fat-soluble vitamins are A, D, E, and K. Vitamins are required to perform many functions in the body such as making red blood cells, synthesizing bone tissue, and playing a role in normal vision, nervous system function, and immune system function.",499,253,137,0.55159884691238403,0.63450645609924461,2,1
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,31,row_f5adc9cff1476f356f254298,table_row,A,body_only,"Vitamins: A
+Major Functions: Vision, reproduction, immune system function",73,241,25,-2.7007637023925781,0.062928306763556818,3,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,33,row_e789ac8bf624507ecf96e878,table_row,E,body_only,"Vitamins: E
+Major Functions: Antioxidant, cell membrane protection",66,247,26,-2.832341194152832,0.055601334249211536,4,0
+Q004,What is the role of vitamin D?,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,9,prose,3,0,-4.1985464096069336,4,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,prose,,body_only,"Vitamin deficiencies can cause severe health problems and even death. For example, a deficiency in niacin causes a disease called pellagra, which was common in the early twentieth century in some parts of America. The common signs and symptoms of pellagra are known as the “4D’s—diarrhea, dermatitis, dementia, and death.” Until scientists found out that better diets relieved the signs and symptoms of pellagra, many people with the disease ended up hospitalized in insane asylums awaiting death. Other vitamins were also found to prevent certain disorders and diseases such as scurvy (vitamin C), night blindness vitamin A, and rickets (vitamin D).",650,255,155,-4.1985464096069336,0.014795204735746975,5,2
+Q004,What is the role of vitamin D?,human_nutrition_table_e3be8771fbbc191da1915a5f,7,table,4,0,-6.2082538604736328,30,row_8511a3d3fc26eeef27eb0da5,table_row,C (ascorbic acid),body_only,"Vitamins: C (ascorbic acid)
+Major Functions: Collagen synthesis, antioxidant",76,257,33,-4.4532451629638672,0.011506782205319515,6,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,body_only,"Vitamins: K
+Major Functions: Bone and teeth health maintenance, blood clotting",78,250,28,-4.5346040725708008,0.010617220108013713,7,0
+Q004,What is the role of vitamin D?,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,1,prose,5,0,-4.5568327903747559,1,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,prose,,body_only,"Micronutrients are nutrients required by the body in lesser amounts, but are still essential for carrying out bodily functions. Micronutrients include all the essential minerals and vitamins. There are sixteen essential minerals and thirteen vitamins (See Table 1.1 “Minerals and Their Major Functions” and Table 1.2 “Vitamins and Their Major Functions” for a complete list and their major functions). In contrast to carbohydrates, lipids, and proteins, micronutrients are not sources of energy (calories), but they assist in the process as cofactors or components of enzymes (i.e., coenzymes). Enzymes are proteins that catalyze chemical reactions in the body and are involved in all aspects of body functions from producing energy, to digesting nutrients, to building macromolecules. Micronutrients play many essential roles in the body.",839,260,198,-4.5568327903747559,0.010386240843130239,8,0
+Q004,What is the role of vitamin D?,human_nutrition_prose_d0cf58faf42285dd131d1f4b,5,prose,2,0,0.55159884691238403,3,human_nutrition_prose_d0cf58faf42285dd131d1f4b,prose,,body_without_labels,"The thirteen vitamins are categorized as either water-soluble or fat-soluble. The water-soluble vitamins are vitamin C and all the B vitamins, which include thiamine, riboflavin, niacin, pantothenic acid, pyridoxine, biotin, folate and cobalamin. The fat-soluble vitamins are A, D, E, and K. Vitamins are required to perform many functions in the body such as making red blood cells, synthesizing bone tissue, and playing a role in normal vision, nervous system function, and immune system function.",499,253,137,0.55159884691238403,0.63450645609924461,1,1
+Q004,What is the role of vitamin D?,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,9,prose,3,0,-4.1985464096069336,4,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,prose,,body_without_labels,"Vitamin deficiencies can cause severe health problems and even death. For example, a deficiency in niacin causes a disease called pellagra, which was common in the early twentieth century in some parts of America. The common signs and symptoms of pellagra are known as the “4D’s—diarrhea, dermatitis, dementia, and death.” Until scientists found out that better diets relieved the signs and symptoms of pellagra, many people with the disease ended up hospitalized in insane asylums awaiting death. Other vitamins were also found to prevent certain disorders and diseases such as scurvy (vitamin C), night blindness vitamin A, and rickets (vitamin D).",650,255,155,-4.1985464096069336,0.014795204735746975,2,2
+Q004,What is the role of vitamin D?,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,1,prose,5,0,-4.5568327903747559,1,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,prose,,body_without_labels,"Micronutrients are nutrients required by the body in lesser amounts, but are still essential for carrying out bodily functions. Micronutrients include all the essential minerals and vitamins. There are sixteen essential minerals and thirteen vitamins (See Table 1.1 “Minerals and Their Major Functions” and Table 1.2 “Vitamins and Their Major Functions” for a complete list and their major functions). In contrast to carbohydrates, lipids, and proteins, micronutrients are not sources of energy (calories), but they assist in the process as cofactors or components of enzymes (i.e., coenzymes). Enzymes are proteins that catalyze chemical reactions in the body and are involved in all aspects of body functions from producing energy, to digesting nutrients, to building macromolecules. Micronutrients play many essential roles in the body.",839,260,198,-4.5568327903747559,0.010386240843130239,3,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,32,row_cf6efc560dad72bf6d545a5c,table_row,D,body_without_labels,"D Bone and teeth health maintenance, immune system function",59,245,21,-7.9219503402709961,0.00036256275958238687,4,2
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,31,row_f5adc9cff1476f356f254298,table_row,A,body_without_labels,"A Vision, reproduction, immune system function",46,242,19,-10.042835235595703,4.3494384031613293e-05,5,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,33,row_e789ac8bf624507ecf96e878,table_row,E,body_without_labels,"E Antioxidant, cell membrane protection",39,248,20,-10.050095558166504,4.3179757934501044e-05,6,0
+Q004,What is the role of vitamin D?,human_nutrition_table_e3be8771fbbc191da1915a5f,7,table,4,0,-6.2082538604736328,30,row_8511a3d3fc26eeef27eb0da5,table_row,C (ascorbic acid),body_without_labels,"C (ascorbic acid) Collagen synthesis, antioxidant",49,258,27,-10.47603702545166,2.8203478704063549e-05,7,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,body_without_labels,"K Bone and teeth health maintenance, blood clotting",51,251,22,-10.917915344238281,1.8130164233717477e-05,8,0
+Q004,What is the role of vitamin D?,human_nutrition_prose_d0cf58faf42285dd131d1f4b,5,prose,2,0,0.55159884691238403,3,human_nutrition_prose_d0cf58faf42285dd131d1f4b,prose,,enriched,"Section: Vitamins
+
+The thirteen vitamins are categorized as either water-soluble or fat-soluble. The water-soluble vitamins are vitamin C and all the B vitamins, which include thiamine, riboflavin, niacin, pantothenic acid, pyridoxine, biotin, folate and cobalamin. The fat-soluble vitamins are A, D, E, and K. Vitamins are required to perform many functions in the body such as making red blood cells, synthesizing bone tissue, and playing a role in normal vision, nervous system function, and immune system function.",518,252,141,0.23965561389923096,0.559628778981896,1,1
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,32,row_cf6efc560dad72bf6d545a5c,table_row,D,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: D
+Major Functions: Bone and teeth health maintenance, immune system function",197,243,51,-0.98172318935394287,0.27254999906758537,2,2
+Q004,What is the role of vitamin D?,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,9,prose,3,0,-4.1985464096069336,4,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,prose,,enriched,"Section: Vitamins
+
+Vitamin deficiencies can cause severe health problems and even death. For example, a deficiency in niacin causes a disease called pellagra, which was common in the early twentieth century in some parts of America. The common signs and symptoms of pellagra are known as the “4D’s—diarrhea, dermatitis, dementia, and death.” Until scientists found out that better diets relieved the signs and symptoms of pellagra, many people with the disease ended up hospitalized in insane asylums awaiting death. Other vitamins were also found to prevent certain disorders and diseases such as scurvy (vitamin C), night blindness vitamin A, and rickets (vitamin D).",669,254,159,-3.9158420562744141,0.019534562620892749,3,2
+Q004,What is the role of vitamin D?,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,1,prose,5,0,-4.5568327903747559,1,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,prose,,enriched,"Section: Micronutrients
+
+Micronutrients are nutrients required by the body in lesser amounts, but are still essential for carrying out bodily functions. Micronutrients include all the essential minerals and vitamins. There are sixteen essential minerals and thirteen vitamins (See Table 1.1 “Minerals and Their Major Functions” and Table 1.2 “Vitamins and Their Major Functions” for a complete list and their major functions). In contrast to carbohydrates, lipids, and proteins, micronutrients are not sources of energy (calories), but they assist in the process as cofactors or components of enzymes (i.e., coenzymes). Enzymes are proteins that catalyze chemical reactions in the body and are involved in all aspects of body functions from producing energy, to digesting nutrients, to building macromolecules. Micronutrients play many essential roles in the body.",864,259,204,-5.0156941413879395,0.0065893190550335417,4,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,33,row_e789ac8bf624507ecf96e878,table_row,E,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: E
+Major Functions: Antioxidant, cell membrane protection",177,246,50,-5.7410058975219727,0.003201255226757003,5,0
+Q004,What is the role of vitamin D?,human_nutrition_table_e3be8771fbbc191da1915a5f,7,table,4,0,-6.2082538604736328,30,row_8511a3d3fc26eeef27eb0da5,table_row,C (ascorbic acid),enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Water-soluble
+
+Vitamins: C (ascorbic acid)
+Major Functions: Collagen synthesis, antioxidant",189,256,57,-6.2082538604736328,0.0020087059171919738,6,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,31,row_f5adc9cff1476f356f254298,table_row,A,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: A
+Major Functions: Vision, reproduction, immune system function",184,240,49,-6.2374334335327148,0.0019510523376211498,7,0
+Q004,What is the role of vitamin D?,human_nutrition_table_d28939616cc0421bdcc5fefc,8,table,1,2,-1.19740891456604,34,row_b5ecfc3a4b821be44b58c2ec,table_row,K,enriched,"Table: Table 1.2 Vitamins and Their Major Functions
+Columns: Vitamins | Major Functions
+Category: Fat-soluble
+
+Vitamins: K
+Major Functions: Bone and teeth health maintenance, blood clotting",189,249,52,-6.3046679496765137,0.0018244183878265473,8,0

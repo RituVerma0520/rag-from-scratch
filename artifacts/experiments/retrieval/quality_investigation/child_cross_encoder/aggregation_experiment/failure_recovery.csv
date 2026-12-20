@@ -1,0 +1,25 @@
+configuration,Q001_relevant_ranks,Q001_first_relevant,Q001_complete_at_2,Q001_complete_at_3,Q001_top_parent,Q003_relevant_ranks,Q003_first_relevant,Q003_complete_at_2,Q003_complete_at_3,Q003_top_parent,Q004_relevant_ranks,Q004_first_relevant,Q004_complete_at_2,Q004_complete_at_3,Q004_top_parent
+body_only__log_mean_exp,"[2, 3]",2,0,1,10,"[1, 2]",1,1,1,8,[1],1,1,1,8
+body_only__max_logit,"[2, 3]",2,0,1,10,"[2, 3]",2,0,1,3,[1],1,1,1,8
+body_only__mean_all,"[3, 4]",3,0,0,4,"[1, 2]",1,1,1,8,[2],2,1,1,5
+body_only__mean_top2,"[2, 3]",2,0,1,10,"[1, 2]",1,1,1,8,[2],2,1,1,5
+body_only__mean_top2_sigmoid,"[2, 3]",2,0,1,10,"[1, 2]",1,1,1,8,[2],2,1,1,5
+body_only__mean_top3,"[2, 3]",2,0,1,10,"[1, 2]",1,1,1,8,[2],2,1,1,5
+body_only__noisy_or,"[2, 3]",2,0,1,10,"[1, 2]",1,1,1,8,[1],1,1,1,8
+body_only__weighted_top2,"[2, 3]",2,0,1,10,"[1, 2]",1,1,1,2,[1],1,1,1,8
+body_without_labels__log_mean_exp,"[3, 5]",3,0,0,10,"[1, 2]",1,1,1,8,[4],4,0,0,5
+body_without_labels__max_logit,"[2, 5]",2,0,0,10,"[1, 2]",1,1,1,2,[4],4,0,0,5
+body_without_labels__mean_all,"[3, 5]",3,0,0,4,"[1, 2]",1,1,1,8,[4],4,0,0,5
+body_without_labels__mean_top2,"[1, 5]",1,0,0,2,"[1, 2]",1,1,1,8,[4],4,0,0,5
+body_without_labels__mean_top2_sigmoid,"[2, 5]",2,0,0,10,"[1, 2]",1,1,1,8,[4],4,0,0,5
+body_without_labels__mean_top3,"[2, 5]",2,0,0,4,"[1, 2]",1,1,1,8,[4],4,0,0,5
+body_without_labels__noisy_or,"[2, 5]",2,0,0,10,"[1, 2]",1,1,1,8,[4],4,0,0,5
+body_without_labels__weighted_top2,"[2, 5]",2,0,0,10,"[1, 2]",1,1,1,8,[4],4,0,0,5
+enriched__log_mean_exp,"[3, 4]",3,0,0,10,"[1, 2]",1,1,1,2,[2],2,1,1,5
+enriched__max_logit,"[2, 4]",2,0,0,10,"[2, 3]",2,0,1,3,[2],2,1,1,5
+enriched__mean_all,"[3, 4]",3,0,0,4,"[1, 2]",1,1,1,8,[3],3,0,1,5
+enriched__mean_top2,"[2, 4]",2,0,0,10,"[1, 2]",1,1,1,2,[2],2,1,1,5
+enriched__mean_top2_sigmoid,"[2, 4]",2,0,0,10,"[1, 2]",1,1,1,2,[2],2,1,1,5
+enriched__mean_top3,"[3, 4]",3,0,0,10,"[1, 2]",1,1,1,2,[3],3,0,1,5
+enriched__noisy_or,"[2, 4]",2,0,0,10,"[1, 2]",1,1,1,2,[2],2,1,1,5
+enriched__weighted_top2,"[2, 4]",2,0,0,10,"[1, 2]",1,1,1,2,[2],2,1,1,5

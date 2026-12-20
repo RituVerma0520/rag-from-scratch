@@ -1,0 +1,14 @@
+variant_id,family,query,same_target
+A00,baseline,Which nutrients help maintain strong bones?,True
+A01,ablation,Which nutrients help maintain bones?,True
+A02,substitution,Which nutrients help maintain healthy bones?,True
+A03,paraphrase,Which nutrients support bone health?,True
+A04,paraphrase,Which nutrients are important for bone health?,True
+A05,broader_query,What helps maintain strong bones?,False
+A06,keyword,Nutrients for strong bones,True
+A07,keyword,Nutrients for bone health,True
+A08,source_style,Bone health maintenance,False
+A09,paraphrase,Which nutrients help maintain bone strength?,True
+A10,paraphrase,Which nutrients support healthy bones?,True
+A11,positive_control,Bone and teeth health maintenance,False
+A12,contrastive_control,Which nutrients help maintain strong muscles?,False

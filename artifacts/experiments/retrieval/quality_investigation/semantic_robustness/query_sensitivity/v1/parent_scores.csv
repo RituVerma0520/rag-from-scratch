@@ -1,0 +1,66 @@
+variant_id,family,query,same_target,parent_index,parent_logit,child_count,hybrid_rank,parent_rank
+A00,baseline,Which nutrients help maintain strong bones?,True,10,-0.14609457552433014,6,1,1
+A00,baseline,Which nutrients help maintain strong bones?,True,2,-2.5223143100738525,7,2,2
+A00,baseline,Which nutrients help maintain strong bones?,True,8,-2.8898701667785645,4,4,3
+A00,baseline,Which nutrients help maintain strong bones?,True,3,-4.81959867477417,9,5,4
+A00,baseline,Which nutrients help maintain strong bones?,True,4,-5.062285900115967,1,3,5
+A01,ablation,Which nutrients help maintain bones?,True,8,0.3355669379234314,4,4,1
+A01,ablation,Which nutrients help maintain bones?,True,2,-0.026366129517555237,7,2,2
+A01,ablation,Which nutrients help maintain bones?,True,3,-1.9964823722839355,9,5,3
+A01,ablation,Which nutrients help maintain bones?,True,10,-3.0348527431488037,6,1,4
+A01,ablation,Which nutrients help maintain bones?,True,4,-3.803833246231079,1,3,5
+A02,substitution,Which nutrients help maintain healthy bones?,True,8,0.0652604028582573,4,4,1
+A02,substitution,Which nutrients help maintain healthy bones?,True,2,-0.00898364931344986,7,2,2
+A02,substitution,Which nutrients help maintain healthy bones?,True,10,-1.532658338546753,6,1,3
+A02,substitution,Which nutrients help maintain healthy bones?,True,3,-1.879432201385498,9,5,4
+A02,substitution,Which nutrients help maintain healthy bones?,True,4,-3.982203483581543,1,3,5
+A03,paraphrase,Which nutrients support bone health?,True,8,-0.33889734745025635,4,4,1
+A03,paraphrase,Which nutrients support bone health?,True,2,-1.1145145893096924,7,2,2
+A03,paraphrase,Which nutrients support bone health?,True,3,-3.1935057640075684,9,5,3
+A03,paraphrase,Which nutrients support bone health?,True,10,-4.762779235839844,6,1,4
+A03,paraphrase,Which nutrients support bone health?,True,4,-5.253087043762207,1,3,5
+A04,paraphrase,Which nutrients are important for bone health?,True,8,-0.05597202107310295,4,4,1
+A04,paraphrase,Which nutrients are important for bone health?,True,2,-0.7885768413543701,7,2,2
+A04,paraphrase,Which nutrients are important for bone health?,True,10,-2.4912033081054688,6,1,3
+A04,paraphrase,Which nutrients are important for bone health?,True,3,-2.888519287109375,9,5,4
+A04,paraphrase,Which nutrients are important for bone health?,True,4,-4.482457637786865,1,3,5
+A05,broader_query,What helps maintain strong bones?,False,10,-3.3127479553222656,6,1,1
+A05,broader_query,What helps maintain strong bones?,False,2,-4.332973480224609,7,2,2
+A05,broader_query,What helps maintain strong bones?,False,3,-5.2911882400512695,9,5,3
+A05,broader_query,What helps maintain strong bones?,False,8,-5.699945449829102,4,4,4
+A05,broader_query,What helps maintain strong bones?,False,4,-6.567202091217041,1,3,5
+A06,keyword,Nutrients for strong bones,True,10,-0.01934228092432022,6,1,1
+A06,keyword,Nutrients for strong bones,True,4,-5.773975849151611,1,3,2
+A06,keyword,Nutrients for strong bones,True,8,-5.922392845153809,4,4,3
+A06,keyword,Nutrients for strong bones,True,2,-6.37259578704834,7,2,4
+A06,keyword,Nutrients for strong bones,True,3,-8.316104888916016,9,5,5
+A07,keyword,Nutrients for bone health,True,8,-1.1531686782836914,4,4,1
+A07,keyword,Nutrients for bone health,True,2,-2.005955696105957,7,2,2
+A07,keyword,Nutrients for bone health,True,3,-3.512040138244629,9,5,3
+A07,keyword,Nutrients for bone health,True,10,-3.614973783493042,6,1,4
+A07,keyword,Nutrients for bone health,True,4,-4.075236797332764,1,3,5
+A08,source_style,Bone health maintenance,False,2,1.8338630199432373,7,2,1
+A08,source_style,Bone health maintenance,False,3,1.8238182067871094,9,5,2
+A08,source_style,Bone health maintenance,False,8,1.6253998279571533,4,4,3
+A08,source_style,Bone health maintenance,False,4,-7.539592742919922,1,3,4
+A08,source_style,Bone health maintenance,False,10,-10.559820175170898,6,1,5
+A09,paraphrase,Which nutrients help maintain bone strength?,True,2,-2.569660186767578,7,2,1
+A09,paraphrase,Which nutrients help maintain bone strength?,True,8,-3.186288595199585,4,4,2
+A09,paraphrase,Which nutrients help maintain bone strength?,True,10,-3.789829730987549,6,1,3
+A09,paraphrase,Which nutrients help maintain bone strength?,True,4,-4.468711853027344,1,3,4
+A09,paraphrase,Which nutrients help maintain bone strength?,True,3,-5.259204864501953,9,5,5
+A10,paraphrase,Which nutrients support healthy bones?,True,8,-1.887385368347168,4,4,1
+A10,paraphrase,Which nutrients support healthy bones?,True,2,-1.978895902633667,7,2,2
+A10,paraphrase,Which nutrients support healthy bones?,True,10,-2.5519180297851562,6,1,3
+A10,paraphrase,Which nutrients support healthy bones?,True,3,-4.252730369567871,9,5,4
+A10,paraphrase,Which nutrients support healthy bones?,True,4,-5.534439563751221,1,3,5
+A11,positive_control,Bone and teeth health maintenance,False,3,5.795680522918701,9,5,1
+A11,positive_control,Bone and teeth health maintenance,False,2,5.681827545166016,7,2,2
+A11,positive_control,Bone and teeth health maintenance,False,8,5.590530872344971,4,4,3
+A11,positive_control,Bone and teeth health maintenance,False,4,-10.055376052856445,1,3,4
+A11,positive_control,Bone and teeth health maintenance,False,10,-11.052046775817871,6,1,5
+A12,contrastive_control,Which nutrients help maintain strong muscles?,False,10,4.522941589355469,6,1,1
+A12,contrastive_control,Which nutrients help maintain strong muscles?,False,2,-3.513205051422119,7,2,2
+A12,contrastive_control,Which nutrients help maintain strong muscles?,False,4,-4.948256492614746,1,3,3
+A12,contrastive_control,Which nutrients help maintain strong muscles?,False,8,-6.870335102081299,4,4,4
+A12,contrastive_control,Which nutrients help maintain strong muscles?,False,3,-8.35775375366211,9,5,5

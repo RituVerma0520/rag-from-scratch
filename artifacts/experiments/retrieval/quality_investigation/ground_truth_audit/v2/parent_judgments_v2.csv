@@ -1,0 +1,61 @@
+query_id,query,parent_index,parent_id,reviewed_grade,child_count,direct_children,contextual_children,irrelevant_children
+Q001,Which nutrients help maintain strong bones?,0,human_nutrition_prose_d1e7dd5ced6f4431d91875eb,0,1,0,0,1
+Q001,Which nutrients help maintain strong bones?,1,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,0,1,0,0,1
+Q001,Which nutrients help maintain strong bones?,2,human_nutrition_table_4e4af6cc1827c54d575e3081,2,7,2,0,5
+Q001,Which nutrients help maintain strong bones?,3,human_nutrition_table_660a38365eb19d9a02e351c9,2,9,1,0,8
+Q001,Which nutrients help maintain strong bones?,4,human_nutrition_prose_c333ef93b9e701c75e7cbd99,1,1,0,1,0
+Q001,Which nutrients help maintain strong bones?,5,human_nutrition_prose_d0cf58faf42285dd131d1f4b,1,1,0,1,0
+Q001,Which nutrients help maintain strong bones?,6,human_nutrition_table_2c55efbab9b5e6d52bbb9422,0,8,0,0,8
+Q001,Which nutrients help maintain strong bones?,7,human_nutrition_table_e3be8771fbbc191da1915a5f,0,1,0,0,1
+Q001,Which nutrients help maintain strong bones?,8,human_nutrition_table_d28939616cc0421bdcc5fefc,2,4,2,0,2
+Q001,Which nutrients help maintain strong bones?,9,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,0,1,0,0,1
+Q001,Which nutrients help maintain strong bones?,10,human_nutrition_table_63e1a8074d917ea06858c515,0,6,0,0,6
+Q001,Which nutrients help maintain strong bones?,11,human_nutrition_prose_69231e72cb1d5fd18b58d40d,0,1,0,0,1
+Q002,What is the function of calcium?,0,human_nutrition_prose_d1e7dd5ced6f4431d91875eb,0,1,0,0,1
+Q002,What is the function of calcium?,1,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,0,1,0,0,1
+Q002,What is the function of calcium?,2,human_nutrition_table_4e4af6cc1827c54d575e3081,2,7,1,0,6
+Q002,What is the function of calcium?,3,human_nutrition_table_660a38365eb19d9a02e351c9,0,9,0,0,9
+Q002,What is the function of calcium?,4,human_nutrition_prose_c333ef93b9e701c75e7cbd99,1,1,0,1,0
+Q002,What is the function of calcium?,5,human_nutrition_prose_d0cf58faf42285dd131d1f4b,0,1,0,0,1
+Q002,What is the function of calcium?,6,human_nutrition_table_2c55efbab9b5e6d52bbb9422,0,8,0,0,8
+Q002,What is the function of calcium?,7,human_nutrition_table_e3be8771fbbc191da1915a5f,0,1,0,0,1
+Q002,What is the function of calcium?,8,human_nutrition_table_d28939616cc0421bdcc5fefc,0,4,0,0,4
+Q002,What is the function of calcium?,9,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,0,1,0,0,1
+Q002,What is the function of calcium?,10,human_nutrition_table_63e1a8074d917ea06858c515,0,6,0,0,6
+Q002,What is the function of calcium?,11,human_nutrition_prose_69231e72cb1d5fd18b58d40d,0,1,0,0,1
+Q003,Bone and teeth health maintenance,0,human_nutrition_prose_d1e7dd5ced6f4431d91875eb,0,1,0,0,1
+Q003,Bone and teeth health maintenance,1,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,0,1,0,0,1
+Q003,Bone and teeth health maintenance,2,human_nutrition_table_4e4af6cc1827c54d575e3081,2,7,2,0,5
+Q003,Bone and teeth health maintenance,3,human_nutrition_table_660a38365eb19d9a02e351c9,2,9,1,0,8
+Q003,Bone and teeth health maintenance,4,human_nutrition_prose_c333ef93b9e701c75e7cbd99,1,1,0,1,0
+Q003,Bone and teeth health maintenance,5,human_nutrition_prose_d0cf58faf42285dd131d1f4b,1,1,0,1,0
+Q003,Bone and teeth health maintenance,6,human_nutrition_table_2c55efbab9b5e6d52bbb9422,0,8,0,0,8
+Q003,Bone and teeth health maintenance,7,human_nutrition_table_e3be8771fbbc191da1915a5f,0,1,0,0,1
+Q003,Bone and teeth health maintenance,8,human_nutrition_table_d28939616cc0421bdcc5fefc,2,4,2,0,2
+Q003,Bone and teeth health maintenance,9,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,0,1,0,0,1
+Q003,Bone and teeth health maintenance,10,human_nutrition_table_63e1a8074d917ea06858c515,0,6,0,0,6
+Q003,Bone and teeth health maintenance,11,human_nutrition_prose_69231e72cb1d5fd18b58d40d,0,1,0,0,1
+Q004,What is the role of vitamin D?,0,human_nutrition_prose_d1e7dd5ced6f4431d91875eb,0,1,0,0,1
+Q004,What is the role of vitamin D?,1,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,0,1,0,0,1
+Q004,What is the role of vitamin D?,2,human_nutrition_table_4e4af6cc1827c54d575e3081,0,7,0,0,7
+Q004,What is the role of vitamin D?,3,human_nutrition_table_660a38365eb19d9a02e351c9,0,9,0,0,9
+Q004,What is the role of vitamin D?,4,human_nutrition_prose_c333ef93b9e701c75e7cbd99,0,1,0,0,1
+Q004,What is the role of vitamin D?,5,human_nutrition_prose_d0cf58faf42285dd131d1f4b,1,1,0,1,0
+Q004,What is the role of vitamin D?,6,human_nutrition_table_2c55efbab9b5e6d52bbb9422,0,8,0,0,8
+Q004,What is the role of vitamin D?,7,human_nutrition_table_e3be8771fbbc191da1915a5f,0,1,0,0,1
+Q004,What is the role of vitamin D?,8,human_nutrition_table_d28939616cc0421bdcc5fefc,2,4,1,0,3
+Q004,What is the role of vitamin D?,9,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,2,1,1,0,0
+Q004,What is the role of vitamin D?,10,human_nutrition_table_63e1a8074d917ea06858c515,0,6,0,0,6
+Q004,What is the role of vitamin D?,11,human_nutrition_prose_69231e72cb1d5fd18b58d40d,0,1,0,0,1
+Q005,Which nutrient helps regulate body temperature?,0,human_nutrition_prose_d1e7dd5ced6f4431d91875eb,2,1,1,0,0
+Q005,Which nutrient helps regulate body temperature?,1,human_nutrition_prose_3bbf3b2741bb48ef7dbbb15a,0,1,0,0,1
+Q005,Which nutrient helps regulate body temperature?,2,human_nutrition_table_4e4af6cc1827c54d575e3081,0,7,0,0,7
+Q005,Which nutrient helps regulate body temperature?,3,human_nutrition_table_660a38365eb19d9a02e351c9,0,9,0,0,9
+Q005,Which nutrient helps regulate body temperature?,4,human_nutrition_prose_c333ef93b9e701c75e7cbd99,0,1,0,0,1
+Q005,Which nutrient helps regulate body temperature?,5,human_nutrition_prose_d0cf58faf42285dd131d1f4b,0,1,0,0,1
+Q005,Which nutrient helps regulate body temperature?,6,human_nutrition_table_2c55efbab9b5e6d52bbb9422,0,8,0,0,8
+Q005,Which nutrient helps regulate body temperature?,7,human_nutrition_table_e3be8771fbbc191da1915a5f,0,1,0,0,1
+Q005,Which nutrient helps regulate body temperature?,8,human_nutrition_table_d28939616cc0421bdcc5fefc,0,4,0,0,4
+Q005,Which nutrient helps regulate body temperature?,9,human_nutrition_prose_68f50f89e6aeec0e6a4791ab,0,1,0,0,1
+Q005,Which nutrient helps regulate body temperature?,10,human_nutrition_table_63e1a8074d917ea06858c515,2,6,2,0,4
+Q005,Which nutrient helps regulate body temperature?,11,human_nutrition_prose_69231e72cb1d5fd18b58d40d,0,1,0,0,1

@@ -1,0 +1,10 @@
+variant_id,query,parent_order,direct_parent_ranks,precision_at_1,recall_at_3,complete_evidence_at_3,mrr_at_5,ndcg_at_3,ndcg_at_5,hard_negative_parent_rank
+A00,Which nutrients help maintain strong bones?,"[10, 2, 8, 3, 4]","[2, 3, 4]",0,0.6666666666666666,0,0.5,0.5307212739772434,0.7328286204777911,1
+A01,Which nutrients help maintain bones?,"[8, 2, 3, 10, 4]","[1, 2, 3]",1,1.0,1,1.0,1.0,1.0,4
+A02,Which nutrients help maintain healthy bones?,"[8, 2, 10, 3, 4]","[1, 2, 4]",1,0.6666666666666666,0,1.0,0.7653606369886217,0.9674679834891693,3
+A03,Which nutrients support bone health?,"[8, 2, 3, 10, 4]","[1, 2, 3]",1,1.0,1,1.0,1.0,1.0,4
+A04,Which nutrients are important for bone health?,"[8, 2, 10, 3, 4]","[1, 2, 4]",1,0.6666666666666666,0,1.0,0.7653606369886217,0.9674679834891693,3
+A06,Nutrients for strong bones,"[10, 4, 8, 2, 3]","[3, 4, 5]",0,0.3333333333333333,0,0.3333333333333333,0.23463936301137822,0.6182885020492784,1
+A07,Nutrients for bone health,"[8, 2, 3, 10, 4]","[1, 2, 3]",1,1.0,1,1.0,1.0,1.0,4
+A09,Which nutrients help maintain bone strength?,"[2, 8, 10, 4, 3]","[1, 2, 5]",1,0.6666666666666666,0,1.0,0.7653606369886217,0.9469024295259745,3
+A10,Which nutrients support healthy bones?,"[8, 2, 10, 3, 4]","[1, 2, 4]",1,0.6666666666666666,0,1.0,0.7653606369886217,0.9674679834891693,3

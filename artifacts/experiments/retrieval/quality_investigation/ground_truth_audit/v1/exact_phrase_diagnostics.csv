@@ -1,0 +1,11 @@
+query_id,query,parent_index,unit_position,entity,original_grade,explicitly_judged,requires_review,source_text
+Q003,Bone and teeth health maintenance,2,9,Calcium,2,True,False,"Minerals: Calcium
+Major Functions: Bone and teeth health maintenance, nerve transmission, muscle contraction, blood clotting"
+Q003,Bone and teeth health maintenance,2,10,Phosphorus,2,True,False,"Minerals: Phosphorus
+Major Functions: Bone and teeth health maintenance, acid-base balance"
+Q003,Bone and teeth health maintenance,3,19,Fluoride,0,False,True,"Minerals: Fluoride
+Major Functions: Bone and teeth health maintenance, tooth decay prevention"
+Q003,Bone and teeth health maintenance,8,32,D,2,True,False,"Vitamins: D
+Major Functions: Bone and teeth health maintenance, immune system function"
+Q003,Bone and teeth health maintenance,8,34,K,2,True,False,"Vitamins: K
+Major Functions: Bone and teeth health maintenance, blood clotting"

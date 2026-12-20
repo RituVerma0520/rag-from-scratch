@@ -1,0 +1,16 @@
+query_id,representation,top_parent,top_entity,top_grade,direct_required,direct_available,direct_child_ranks,missing_direct_units,direct_in_top_5
+Q001,body_only,10,Protein,0,5,5,"[2, 3, 4, 5, 6]",0,4
+Q001,body_without_labels,10,Protein,0,5,5,"[2, 3, 7, 13, 18]",0,2
+Q001,enriched,10,Protein,0,5,5,"[2, 3, 6, 7, 9]",0,2
+Q002,body_only,2,Calcium,2,1,1,[1],0,1
+Q002,body_without_labels,2,Calcium,2,1,1,[1],0,1
+Q002,enriched,2,Calcium,2,1,1,[1],0,1
+Q003,body_only,3,Fluoride,2,5,5,"[1, 2, 3, 4, 5]",0,5
+Q003,body_without_labels,2,Calcium,2,5,5,"[1, 2, 3, 4, 5]",0,5
+Q003,enriched,3,Fluoride,2,5,5,"[1, 2, 3, 4, 5]",0,5
+Q004,body_only,8,D,2,2,2,"[1, 5]",0,2
+Q004,body_without_labels,5,[prose],1,2,2,"[2, 4]",0,2
+Q004,enriched,5,[prose],1,2,2,"[2, 3]",0,2
+Q005,body_only,10,Fat,2,3,3,"[1, 2, 3]",0,3
+Q005,body_without_labels,0,[prose],2,3,3,"[1, 3, 4]",0,3
+Q005,enriched,10,Fat,2,3,3,"[1, 2, 3]",0,3

@@ -1,0 +1,131 @@
+{
+  "experiment": "semantic_query_sensitivity",
+  "stage": "A",
+  "version": "v1",
+  "source_query_id": "Q001",
+  "representation": "body_only",
+  "parent_aggregation": "max_logit",
+  "ground_truth": "binary_v2",
+  "candidate_count": 27,
+  "variant_count": 13,
+  "same_target_count": 9,
+  "pair_count": 351,
+  "pair_fingerprint": "71592f4b57c408ceed771c0cf43a17ff498c8e01fb17fc6491bf3cf37d709a83",
+  "batch_size": 8,
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "device": "mps",
+  "model_dtype": "torch.float32",
+  "model_limit": 512,
+  "maximum_observed_tokens": 148,
+  "truncated_pairs": 0,
+  "elapsed_seconds": 0.909062749997247,
+  "maximum_reproduction_difference": 0.0,
+  "reproduction_tolerance": 0.0001,
+  "rank_mismatches": 0,
+  "token_mismatches": 0,
+  "python_version": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "torch_version": "2.15.0",
+  "artifacts": [
+    {
+      "filename": "query_variants.csv",
+      "rows": 13,
+      "columns": 4,
+      "bytes": 797,
+      "sha256": "4a3606f2eed59bb0910abd8abaadae3cb84c27071cb986d449eb25ac82a7d095"
+    },
+    {
+      "filename": "frozen_candidates.csv",
+      "rows": 27,
+      "columns": 10,
+      "bytes": 6951,
+      "sha256": "93591da163370ff93f525a7d01d4fb656c759abb9cd0a2ff0d745c87b6a53625"
+    },
+    {
+      "filename": "pair_inventory.csv",
+      "rows": 351,
+      "columns": 18,
+      "bytes": 117432,
+      "sha256": "cb9c0d7a20d050cc8c53250d8c39fd2d2b38d7878fee1b4a1bc8abb25b73d851"
+    },
+    {
+      "filename": "token_summary.csv",
+      "rows": 13,
+      "columns": 7,
+      "bytes": 595,
+      "sha256": "af527fe2d89a9f4dfe3bf0cfa362fddeb9e8f477b9949aac4c662805ea07e530"
+    },
+    {
+      "filename": "inference_summary.csv",
+      "rows": 13,
+      "columns": 6,
+      "bytes": 1154,
+      "sha256": "acb35f4bb49332824043349900af9a5794f87d88fcde0c2c81ade041c4eea0b6"
+    },
+    {
+      "filename": "query_child_scores.csv",
+      "rows": 351,
+      "columns": 21,
+      "bytes": 132810,
+      "sha256": "5701598ff0a8e36efd8f9f7dbecb5d3804ce842e03295110ef2030599f339980"
+    },
+    {
+      "filename": "baseline_reproduction.csv",
+      "rows": 27,
+      "columns": 12,
+      "bytes": 2061,
+      "sha256": "57484fc645c8b67e8e3249960e3150858553f2191c72359f4551c65d410bc1ca"
+    },
+    {
+      "filename": "child_robustness_metrics.csv",
+      "rows": 9,
+      "columns": 23,
+      "bytes": 2764,
+      "sha256": "34ed90daadcd0bcd70c44de9e5543e63641f55783f36b750ee8c972f9dcce6a6"
+    },
+    {
+      "filename": "parent_scores.csv",
+      "rows": 65,
+      "columns": 9,
+      "bytes": 5692,
+      "sha256": "428ff414aed789be1d021675048ebf97839aaae00b04ce42c4470299d3c23954"
+    },
+    {
+      "filename": "parent_robustness_metrics.csv",
+      "rows": 9,
+      "columns": 11,
+      "bytes": 1301,
+      "sha256": "f6b14ef40cb3459764fee6c0e8cd3c6a238ce57d6ee7f60cc89dfaebf50336c8"
+    },
+    {
+      "filename": "contrastive_discrimination.csv",
+      "rows": 27,
+      "columns": 10,
+      "bytes": 2443,
+      "sha256": "5bb2b230a5ae0981a0c3c7e87a9e47540d1e35204412ea7150a2256ebd2e5e3a"
+    },
+    {
+      "filename": "contrastive_focus.csv",
+      "rows": 6,
+      "columns": 10,
+      "bytes": 657,
+      "sha256": "c3aa4ffd998b89a883be9b903b554f5abda58177ed59c26e45eeebcf4345e2d2"
+    },
+    {
+      "filename": "robustness_summary.csv",
+      "rows": 17,
+      "columns": 8,
+      "bytes": 1787,
+      "sha256": "f5c6d56fa149b5e5845cb3410296ae8d886d76bdb25070c2ad284f786416d50e"
+    },
+    {
+      "filename": "query_comparison.csv",
+      "rows": 9,
+      "columns": 8,
+      "bytes": 1138,
+      "sha256": "6666430a5cef2c34262a471fe53809f125b26101302ff46d1e9a15445e27a116"
+    }
+  ]
+}

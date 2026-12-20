@@ -1,0 +1,19 @@
+query_variant_id,stage_a_document,stage_a_logit,stage_a_rank,stage_a_tokens,stage_b_document,stage_b_logit,stage_b_tokens,absolute_difference,token_difference,document_equal
+A00,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-0.14609457552433014,1,44,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-0.14609457552433014,44,0.0,0,True
+A01,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-3.0348527431488037,6,43,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-3.0348527431488037,43,0.0,0,True
+A02,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-1.532658338546753,5,44,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-1.532658338546753,44,0.0,0,True
+A03,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-4.762779235839844,6,43,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-4.762779235839844,43,0.0,0,True
+A06,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-0.01934228092432022,1,41,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",-0.01934228092432022,41,0.0,0,True
+A12,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",4.522941589355469,1,44,"Nutrient: Protein
+Function: Necessary for tissue formation, cell reparation, and hormone and enzyme production. It is essential for building strong muscles and a healthy immune system.",4.522941589355469,44,0.0,0,True

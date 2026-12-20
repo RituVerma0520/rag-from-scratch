@@ -1,0 +1,143 @@
+{
+  "experiment": "corrected_retrieval_evaluation_v2",
+  "ground_truth_versions": [
+    "original_v1",
+    "binary_v2",
+    "graded_v2"
+  ],
+  "query_ids": [
+    "Q001",
+    "Q002",
+    "Q003",
+    "Q004",
+    "Q005"
+  ],
+  "approaches": [
+    "hybrid",
+    "parent_cross_encoder",
+    "body_only__log_mean_exp",
+    "body_only__max_logit",
+    "body_only__mean_all",
+    "body_only__mean_top2",
+    "body_only__mean_top2_sigmoid",
+    "body_only__mean_top3",
+    "body_only__noisy_or",
+    "body_only__weighted_top2",
+    "body_without_labels__log_mean_exp",
+    "body_without_labels__max_logit",
+    "body_without_labels__mean_all",
+    "body_without_labels__mean_top2",
+    "body_without_labels__mean_top2_sigmoid",
+    "body_without_labels__mean_top3",
+    "body_without_labels__noisy_or",
+    "body_without_labels__weighted_top2",
+    "enriched__log_mean_exp",
+    "enriched__max_logit",
+    "enriched__mean_all",
+    "enriched__mean_top2",
+    "enriched__mean_top2_sigmoid",
+    "enriched__mean_top3",
+    "enriched__noisy_or",
+    "enriched__weighted_top2"
+  ],
+  "parent_cutoffs": [
+    1,
+    2,
+    3,
+    5
+  ],
+  "child_cutoffs": [
+    1,
+    3,
+    5
+  ],
+  "direct_threshold": 2,
+  "candidate_depth": 5,
+  "additional_neural_inference": 0,
+  "python_version": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.1",
+  "files": {
+    "input_artifact_inventory.csv": {
+      "rows": 10,
+      "bytes": 964,
+      "sha256": "90fc12227b6a0c31d288032ef24056fddc4da76d16f19a0d634a66b95181c251"
+    },
+    "relevance_inventory.csv": {
+      "rows": 15,
+      "bytes": 565,
+      "sha256": "6d81534025ef78f4b87b4568f6e8485ec5d6dda70a2749d0d628feaffb292982"
+    },
+    "baseline_rankings.csv": {
+      "rows": 10,
+      "bytes": 409,
+      "sha256": "74ba698f9364fffa67e15ca12f022120d8fc316c3ed5b2aac0e316d20ed186dd"
+    },
+    "parent_reproduction_diagnostics.csv": {
+      "rows": 25,
+      "bytes": 1424,
+      "sha256": "57c9fff2db51c72f4246bf0c50f273908a1ef963ba123d342812347f6f16d9b3"
+    },
+    "candidate_conservation.csv": {
+      "rows": 120,
+      "bytes": 5310,
+      "sha256": "c713c0d0e66048fbae889f6c9d10b583cf0c543486a3f78213b1090b8615c5dd"
+    },
+    "parent_evaluation.csv": {
+      "rows": 1560,
+      "bytes": 129251,
+      "sha256": "80c3a345c66c0feedca07d44c397d847cdafae59e16d18a3b981f2429e0744ce"
+    },
+    "original_reproduction_metrics.csv": {
+      "rows": 7,
+      "bytes": 210,
+      "sha256": "3a9953447e0db90408d0ebafd2aaca16a1727eee77654533a34bac304795ccc4"
+    },
+    "parent_leaderboard.csv": {
+      "rows": 78,
+      "bytes": 35978,
+      "sha256": "6ef6ed27cef9e455f05826f46a054b7897f2b65a9b26866ac8a1d276f286fec3"
+    },
+    "ground_truth_sensitivity.csv": {
+      "rows": 26,
+      "bytes": 14002,
+      "sha256": "ee50db384b420203c3b3c61e491fe85400d2b72ad6f144981529798abb420dcc"
+    },
+    "corrected_regressions.csv": {
+      "rows": 26,
+      "bytes": 3937,
+      "sha256": "2badd5a4babbfa17ef0493c2a13db030e8f1a0d77cfebd936e831a5d2e01616e"
+    },
+    "no_regression_candidates.csv": {
+      "rows": 4,
+      "bytes": 594,
+      "sha256": "99cb5cf0155d17843bc09b4e4c45cc70f55094283d1d6e891ebe551fa32bf914"
+    },
+    "candidate_ceiling.csv": {
+      "rows": 5,
+      "bytes": 470,
+      "sha256": "04d486bd85493977d34b9276165ca82bfeca18f47f104ba63b5a269757df6e49"
+    },
+    "child_evaluation.csv": {
+      "rows": 90,
+      "bytes": 6790,
+      "sha256": "6b65035d4ed3f00ab5707e8eb6f507a63edc68e859fef675b277460c39cf3549"
+    },
+    "child_leaderboard.csv": {
+      "rows": 18,
+      "bytes": 2317,
+      "sha256": "040d5e7d1997590c9d91eec4a32311fe44d5d93527dcf9b84b9c61c9343fd04e"
+    },
+    "child_failure_diagnostics.csv": {
+      "rows": 15,
+      "bytes": 893,
+      "sha256": "05aa4578a230f651c5b46fc1b04656b842a373a4dfeea361b1e337939f750bd9"
+    },
+    "focused_child_diagnostics.csv": {
+      "rows": 186,
+      "bytes": 75879,
+      "sha256": "86d8976ebdb4ed872709d302c6ca218428ce71d03d6332b6c2b27a322a6dc0e8"
+    }
+  }
+}

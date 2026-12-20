@@ -1,0 +1,5 @@
+query_contains_strong,document_contains_strong,logit
+True,True,-0.14609457552433014
+True,False,-4.606087684631348
+False,True,-3.0348527431488037
+False,False,-3.384121894836426

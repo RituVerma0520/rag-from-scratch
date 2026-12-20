@@ -1,0 +1,16 @@
+query_id,version,direct_count,contextual_count,direct_parents,contextual_parents
+Q001,original_v1,2,0,"[2, 8]",[]
+Q001,binary_v2,3,0,"[2, 3, 8]",[]
+Q001,graded_v2,3,2,"[2, 3, 8]","[4, 5]"
+Q002,original_v1,1,0,[2],[]
+Q002,binary_v2,1,0,[2],[]
+Q002,graded_v2,1,1,[2],[4]
+Q003,original_v1,2,0,"[2, 8]",[]
+Q003,binary_v2,3,0,"[2, 3, 8]",[]
+Q003,graded_v2,3,2,"[2, 3, 8]","[4, 5]"
+Q004,original_v1,1,0,[8],[]
+Q004,binary_v2,2,0,"[8, 9]",[]
+Q004,graded_v2,2,1,"[8, 9]",[5]
+Q005,original_v1,2,0,"[0, 10]",[]
+Q005,binary_v2,2,0,"[0, 10]",[]
+Q005,graded_v2,2,0,"[0, 10]",[]
